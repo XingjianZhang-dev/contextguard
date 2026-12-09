@@ -1,0 +1,153 @@
+{
+ "repository": "UCI Machine Learning Repository",
+ "archives": {
+  "appliances.zip": {
+   "dataset": "Appliances Energy Prediction",
+   "doi": "10.24432/C5VC8G",
+   "url": "https://archive.ics.uci.edu/static/public/374/appliances+energy+prediction.zip",
+   "sha256": "2fccf354445d886e7917620b0195db1f3e3e34d5a067a93b844694a4c561255a",
+   "license": "CC BY 4.0"
+  },
+  "beijing.zip": {
+   "dataset": "Beijing Multi-Site Air Quality",
+   "doi": "10.24432/C5RK5G",
+   "url": "https://archive.ics.uci.edu/static/public/501/beijing+multi+site+air+quality+data.zip",
+   "sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+   "license": "CC BY 4.0"
+  }
+ },
+ "configurations": {
+  "uci_appliances_10T": {
+   "archive": "appliances.zip",
+   "channels": [
+    "Appliances",
+    "lights",
+    "T1",
+    "RH_1",
+    "T2",
+    "RH_2",
+    "T3",
+    "RH_3",
+    "T4",
+    "RH_4",
+    "T5",
+    "RH_5",
+    "T6",
+    "RH_6",
+    "T7",
+    "RH_7",
+    "T8",
+    "RH_8",
+    "T9",
+    "RH_9",
+    "T_out",
+    "Press_mm_hg",
+    "RH_out",
+    "Windspeed",
+    "Visibility",
+    "Tdewpoint",
+    "rv1"
+   ],
+   "shape": [
+    27,
+    19735
+   ],
+   "missing_fraction": 0.0,
+   "fingerprint": "274e7cabc72c1a3aa10e04a0b5aeff5fb5275b9f6e2e19c327b095a7698fa781",
+   "horizon": 48,
+   "removed_exact_duplicates": [
+    [
+     "rv2",
+     "rv1"
+    ]
+   ],
+   "content_sha256": "f0943d23626b0f9edb15fe63dc9473b88f69db72ffaa94d2ea94deb212fdd87b",
+   "start": "2016-01-11 17:00:00",
+   "freq": "10T"
+  },
+  "uci_beijing_pm25_H": {
+   "archive": "beijing.zip",
+   "channels": [
+    "Aotizhongxin",
+    "Changping",
+    "Dingling",
+    "Dongsi",
+    "Guanyuan",
+    "Gucheng",
+    "Huairou",
+    "Nongzhanguan",
+    "Shunyi",
+    "Tiantan",
+    "Wanliu",
+    "Wanshouxigong"
+   ],
+   "shape": [
+    12,
+    35064
+   ],
+   "missing_fraction": 0.020769164955509924,
+   "fingerprint": "fca1ababe3e8039eead7f1261eb4d4b426abcc225d3c10dc56237be64e8d0290",
+   "horizon": 48,
+   "column": "PM2.5",
+   "content_sha256": "8ebf8787171173ea10772a8d01f3e4d70f077ede3b4f4afddfb9e77b115a4ee2",
+   "start": "2013-03-01 00:00:00",
+   "freq": "H"
+  },
+  "uci_beijing_pm10_H": {
+   "archive": "beijing.zip",
+   "channels": [
+    "Aotizhongxin",
+    "Changping",
+    "Dingling",
+    "Dongsi",
+    "Guanyuan",
+    "Gucheng",
+    "Huairou",
+    "Nongzhanguan",
+    "Shunyi",
+    "Tiantan",
+    "Wanliu",
+    "Wanshouxigong"
+   ],
+   "shape": [
+    12,
+    35064
+   ],
+   "missing_fraction": 0.015326735873450452,
+   "fingerprint": "89bcef8493fba523e0411712e511db23b58315cc3dadd0ccc5f73fffec188165",
+   "horizon": 48,
+   "column": "PM10",
+   "content_sha256": "3292007336e141ceb572c45627646c4748118bacbcdef2541cde3d6a604059e6",
+   "start": "2013-03-01 00:00:00",
+   "freq": "H"
+  },
+  "uci_beijing_no2_H": {
+   "archive": "beijing.zip",
+   "channels": [
+    "Aotizhongxin",
+    "Changping",
+    "Dingling",
+    "Dongsi",
+    "Guanyuan",
+    "Gucheng",
+    "Huairou",
+    "Nongzhanguan",
+    "Shunyi",
+    "Tiantan",
+    "Wanliu",
+    "Wanshouxigong"
+   ],
+   "shape": [
+    12,
+    35064
+   ],
+   "missing_fraction": 0.028794965396608106,
+   "fingerprint": "bc8e0eee3cef34ecf4398d8abaf07a7d954285d363a0860faaee83f45476aef1",
+   "horizon": 48,
+   "column": "NO2",
+   "content_sha256": "f2c04062dcfa31cad099c1c417149576487d30b1d43b7c5b73d7fb2975c5c9b6",
+   "start": "2013-03-01 00:00:00",
+   "freq": "H"
+  }
+ }
+}
