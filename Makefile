@@ -1,6 +1,6 @@
 PYTHON ?= python
 
-.PHONY: install test records summaries consistency tables figures paper
+.PHONY: install test records summaries consistency second-revision second-revision-data tables figures paper
 
 install:            ## package with analysis and test extras
 	$(PYTHON) -m pip install -e ".[analysis,test]"
@@ -19,10 +19,20 @@ summaries:          ## all statistical summaries from the run records (about 10 
 consistency:        ## test-context consistency (needs the GIFT-Eval data)
 	cd analysis && $(PYTHON) test_context_consistency.py
 
+second-revision:    ## second-revision summaries from the run records (about 10 minutes on a laptop)
+	cd analysis/second_revision && $(PYTHON) export_cells.py && $(PYTHON) reanalyses.py && $(PYTHON) new_sources.py \
+	  && $(PYTHON) calibration_equivalence.py && $(PYTHON) helix_budget.py && $(PYTHON) evaluator_checks.py
+
+second-revision-data: ## second-revision analyses of the data (needs the GIFT-Eval data, data/new and PyTorch)
+	cd analysis/second_revision && $(PYTHON) calibration_baseline.py && $(PYTHON) reconstruction.py \
+	  && $(PYTHON) rows_vs_penalty.py
+
 tables:             ## LaTeX tables from results/summaries
 	cd analysis && $(PYTHON) tables.py
+	cd analysis/second_revision && $(PYTHON) tables.py
 
-figures:            ## Figures 1-5 from results/
+figures:            ## Figures 1-5 and Supplementary Fig. S7 from results/
 	$(PYTHON) analysis/figures/fig1_method.py && $(PYTHON) analysis/figures/figures.py
+	cd analysis/second_revision && $(PYTHON) figure_s7.py
 
-paper: summaries tables figures
+paper: summaries second-revision tables figures
