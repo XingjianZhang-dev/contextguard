@@ -1,0 +1,32 @@
+\begin{table}[H]
+\centering
+\caption{Rows versus penalty. Reconstruction error on test contexts with one channel removed over the whole context (weight one, channels active under ContextGuard's gate, geometric mean over channels). Rows: complete-row ridge at ContextGuard's penalty $10^{-3}$ relative to ContextGuard (pairwise rows); Penalty: complete-row ridge at its validated penalty $\lambda$ relative to $10^{-3}$. Their product is the error of validated ridge relative to ContextGuard; the share is the penalty's part of its logarithm, reported where validated ridge trails by at least 5\%. Missing: share of missing entries in the fit segment.}
+\label{tab:s-rowspenalty}
+\small
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lrrrrrr}
+\toprule
+Dataset & $C$ & Missing (\%) & $\lambda$ & Rows & Penalty & Share \\
+\midrule
+ETT1 & 7 & 0.00 & 0.0001 & 1.000 & 0.966 & -- \\
+ETT2 & 7 & 0.00 & 0.03 & 1.000 & 1.288 & 1.00 \\
+Jena & 21 & 0.01 & 0.1 & 1.000 & 15.327 & 1.00 \\
+Bitbrains Fast & 2 & 5.01 & 0.0001 & 1.000 & 0.998 & -- \\
+Bitbrains RND & 2 & 16.92 & 0.0001 & 1.000 & 1.000 & -- \\
+BizITObs App & 2 & 0.00 & 0.03 & 1.000 & 1.006 & -- \\
+BizITObs Service & 2 & 0.00 & 0.0001 & 1.000 & 1.000 & -- \\
+BizITObs L2C & 7 & 0.00 & 0.03 & 1.000 & 1.040 & -- \\
+\midrule
+ETT1 (H) & 7 & 0.00 & 0.0001 & 1.000 & 0.957 & -- \\
+ETT2 (H) & 7 & 0.00 & 1 & 1.000 & 2.693 & 1.00 \\
+Jena (H) & 21 & 0.02 & 3 & 1.000 & 111.180 & 1.00 \\
+Bitbrains Fast (H) & 2 & 5.04 & 0.0001 & 1.000 & 0.996 & -- \\
+Bitbrains RND (H) & 2 & 17.83 & 0.0001 & 1.000 & 0.989 & -- \\
+BizITObs L2C (H) & 7 & 0.00 & 0.03 & 1.000 & 1.006 & -- \\
+\midrule
+Appliances & 27 & 0.00 & 0.03 & 1.000 & 1.140 & 1.00 \\
+Beijing PM2.5 & 12 & 2.08 & 0.0001 & 0.995 & 1.002 & -- \\
+Beijing PM10 & 12 & 1.50 & 0.0001 & 0.986 & 1.000 & -- \\
+Beijing NO$_2$ & 12 & 3.35 & 0.0001 & 0.994 & 1.000 & -- \\
+\bottomrule
+\end{tabular}}
+\end{table}

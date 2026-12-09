@@ -1,0 +1,66 @@
+{
+ "activation_decisions_identical_in_all_runs": true,
+ "max_abs_configuration_mse_change": 1.418,
+ "max_abs_set_mse_change": 0.245,
+ "runs": 540,
+ "sets": {
+  "heldout": {
+   "cells": 180,
+   "mae": 0.12,
+   "mse": 0.245,
+   "mse_by_configuration": {
+    "bitbrains_fast_H": 0.003,
+    "bitbrains_rnd_H": 0.001,
+    "bizitobs_l2c_H": 0.007,
+    "ett1_H": 0.038,
+    "ett2_H": 1.418,
+    "jena_H": 0.011
+   },
+   "quantile_loss": 0.164
+  },
+  "new_sources": {
+   "cells": 120,
+   "mae": 0.025,
+   "mse": 0.023,
+   "mse_by_configuration": {
+    "uci_appliances_10T": 0.082,
+    "uci_beijing_no2_H": -0.002,
+    "uci_beijing_pm10_H": 0.01,
+    "uci_beijing_pm25_H": 0.002
+   },
+   "quantile_loss": 0.043
+  },
+  "primary": {
+   "cells": 160,
+   "mae": 0.028,
+   "mse": 0.033,
+   "mse_by_configuration": {
+    "bitbrains_fast_5T": -0.0,
+    "bitbrains_rnd_5T": 0.0,
+    "bizitobs_application": -0.027,
+    "bizitobs_l2c_5T": -0.005,
+    "bizitobs_service": -0.0,
+    "ett1_15T": 0.144,
+    "ett2_15T": 0.161,
+    "jena_10T": -0.008
+   },
+   "quantile_loss": 0.028
+  },
+  "tirex": {
+   "cells": 80,
+   "mae": 0.029,
+   "mse": 0.041,
+   "mse_by_configuration": {
+    "bitbrains_fast_5T": 0.038,
+    "bitbrains_rnd_5T": -0.006,
+    "bizitobs_application": 0.02,
+    "bizitobs_l2c_5T": -0.014,
+    "bizitobs_service": -0.06,
+    "ett1_15T": 0.186,
+    "ett2_15T": 0.153,
+    "jena_10T": 0.01
+   },
+   "quantile_loss": 0.02
+  }
+ }
+}

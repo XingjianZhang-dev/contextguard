@@ -1,0 +1,31 @@
+\begin{table}[H]
+\centering
+\caption{Calibration baseline and deployed fallback (Section~3.3, Proposition~3). $|\mu_j|$: offset of the fit-segment mean from the training-prefix mean in standardized units (largest over channels); agree: channels whose activation decision is the same when the gate is calibrated against the deployed fallback; $|\tilde a-\widehat a|$: largest weight difference over active channels; deployed ratio: largest calibration error of the deployed repair relative to the deployed fallback over active channels; test: active channels whose test-context reconstruction beats the deployed fallback and their geometric mean error ratio (Chronos-2 cells). Blocks: primary configurations, held-out configurations, and the two new sources (for which the test columns use one channel removed over the whole context of every test window, Section~5.9).}
+\label{tab:s-baseline}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lrrrrrrrr}
+\toprule
+Dataset & $C$ & Active & Agree & $\max|\mu_j|$ & $|\tilde a-\widehat a|$ & Deployed ratio & Test & Test ratio \\
+\midrule
+ETT1 & 7 & 6 & 7/7 & 0.179 & 0.019 & 0.406 & 6/6 & 0.401 \\
+ETT2 & 7 & 5 & 7/7 & 0.270 & 0.009 & 0.850 & 3/5 & 0.868 \\
+Jena & 21 & 19 & 21/21 & 0.193 & 0.002 & 0.845 & 19/19 & 0.070 \\
+Bitbrains Fast & 2 & 2 & 2/2 & 0.004 & 0.000 & 0.001 & 2/2 & 0.001 \\
+Bitbrains RND & 2 & 2 & 2/2 & 0.011 & 0.000 & 0.001 & 2/2 & 0.003 \\
+BizITObs App & 2 & 2 & 2/2 & 0.077 & 0.003 & 0.121 & 2/2 & 0.118 \\
+BizITObs Service & 2 & 2 & 2/2 & 0.026 & 0.000 & 0.940 & 2/2 & 0.917 \\
+BizITObs L2C & 7 & 7 & 7/7 & 0.019 & 0.001 & 0.550 & 7/7 & 0.258 \\
+\midrule
+ETT1 (H) & 7 & 6 & 7/7 & 0.220 & 0.008 & 0.369 & 6/6 & 0.407 \\
+ETT2 (H) & 7 & 5 & 7/7 & 0.231 & 0.115 & 0.848 & 3/5 & 0.924 \\
+Jena (H) & 21 & 19 & 21/21 & 0.156 & 0.003 & 0.727 & 17/19 & 0.065 \\
+Bitbrains Fast (H) & 2 & 2 & 2/2 & 0.019 & 0.000 & 0.003 & 2/2 & 0.001 \\
+Bitbrains RND (H) & 2 & 2 & 2/2 & 0.034 & 0.000 & 0.000 & 2/2 & 0.000 \\
+BizITObs L2C (H) & 7 & 7 & 7/7 & 0.026 & 0.002 & 0.564 & 7/7 & 0.282 \\
+\midrule
+Appliances & 27 & 24 & 27/27 & 0.297 & 0.055 & 0.926 & 23/24 & 0.055 \\
+Beijing PM2.5 & 12 & 12 & 12/12 & 0.021 & 0.002 & 0.124 & 12/12 & 0.068 \\
+\bottomrule
+\end{tabular}}
+\end{table}

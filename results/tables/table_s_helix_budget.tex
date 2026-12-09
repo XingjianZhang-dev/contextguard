@@ -1,0 +1,26 @@
+\begin{table}[H]
+\centering
+\caption{HELIX with a ten-times larger training budget (100 epochs, early-stopping patience 10) and three training seeds, evaluated on the same 160 primary cells as Table~2 of the main text. Negative $\Delta$ favors the method named first; intervals are dataset-cluster 95\% intervals.}
+\label{tab:s-helix-budget}
+\small
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lllrlr}
+\toprule
+Seed & Comparison & Loss & $\Delta$ (\%) & 95\% CI & $W/L$ \\
+\midrule
+2021 & ContextGuard vs extended HELIX & MSE & $-$11.53 & [$-$21.66, $-$2.04] & 121/39 \\
+ & ContextGuard vs extended HELIX & MAE & $-$3.28 & [$-$8.82, 3.67] & 125/35 \\
+ & ContextGuard vs extended HELIX & Quantile loss & $-$4.71 & [$-$12.21, 4.28] & 125/35 \\
+ & Extended vs published HELIX & MSE & $-$8.57 & [$-$16.12, $-$1.56] & 96/64 \\
+\addlinespace
+2022 & ContextGuard vs extended HELIX & MSE & $-$13.00 & [$-$24.93, $-$2.28] & 112/48 \\
+ & ContextGuard vs extended HELIX & MAE & $-$4.12 & [$-$9.92, 2.80] & 105/55 \\
+ & ContextGuard vs extended HELIX & Quantile loss & $-$5.23 & [$-$13.22, 3.80] & 97/63 \\
+ & Extended vs published HELIX & MSE & $-$7.03 & [$-$12.40, $-$1.83] & 110/50 \\
+\addlinespace
+2023 & ContextGuard vs extended HELIX & MSE & $-$9.54 & [$-$19.26, $-$0.61] & 116/44 \\
+ & ContextGuard vs extended HELIX & MAE & $-$1.84 & [$-$7.01, 3.96] & 115/45 \\
+ & ContextGuard vs extended HELIX & Quantile loss & $-$2.44 & [$-$8.71, 4.32] & 119/41 \\
+ & Extended vs published HELIX & MSE & $-$10.59 & [$-$17.95, $-$3.72] & 113/47 \\
+\bottomrule
+\end{tabular}}
+\end{table}

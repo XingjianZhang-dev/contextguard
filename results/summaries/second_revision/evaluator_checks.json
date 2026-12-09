@@ -1,0 +1,14 @@
+{
+ "gpu_vs_cpu": {
+  "max_relative_difference": 3.8053176650646914e-07,
+  "runs": 8
+ },
+ "original_evaluator": {
+  "max_relative_difference": 1.4847809948032666e-07,
+  "runs": 2
+ },
+ "tirex_reference": {
+  "max_relative_difference": 0.00043575246720677026,
+  "runs": 2
+ }
+}

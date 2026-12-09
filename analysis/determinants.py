@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""What determines the gain (Section 5.7, Table 5, Fig. 4, Supplementary Table S12c).
+"""What determines the gain (Section 5.7, Table 4, Fig. 4, Supplementary Table S15).
 
 The forecast improvement equals the loss caused by dropout times the fraction of that loss which repair
 recovers. With the clean-input forecast of the same windows as reference,

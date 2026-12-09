@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Original-study summaries used by the revised paper (Sections 5.1-5.4, Fig. 5A-B, Table S-Holm).
+"""Original-study summaries used by the revised paper (Sections 5.1-5.4 and 5.10-5.11, Fig. 5A-B,
+Supplementary Table S13).
 
 Runs the audit programs of the original study (``experiments/original/scripts``) on the original run
 records and writes their reports to ``results/summaries/original/``, together with the two tables plotted

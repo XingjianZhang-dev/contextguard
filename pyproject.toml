@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "contextguard"
-version = "3.0.0"
+version = "4.0.0"
 description = "Calibrated cross-channel repair of sensor dropout for frozen time-series foundation models"
 readme = "README.md"
 license = { text = "MIT" }

@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{New data sources: ContextGuard relative to topology (geometric change over 10 cells per row; negative favors ContextGuard), MSE wins, and the recovered share (Rec.) of the dropout-induced MSE increase. Active: channels activated by the training-only gate. The PM10 and NO$_2$ networks were added to confirm the healthy-channel effect of Section~5.9 on fresh data.}
+\label{tab:newsources}
+\small
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{llcrrrrr}
+\toprule
+Source & Active & Forecaster & MSE (\%) & MAE (\%) & QL (\%) & Wins & Rec. (\%) \\
+\midrule
+Appliances & 24/27 & Chronos-2 & $-$55.86 & $-$36.25 & $-$45.82 & 10/10 & 95 \\
+ &  & TimesFM 2.5 & $-$54.07 & $-$35.11 & $-$40.58 & 10/10 & 94 \\
+ &  & TiRex & $-$53.86 & $-$34.56 & $-$40.02 & 10/10 & 94 \\
+\addlinespace
+Beijing PM2.5 & 12/12 & Chronos-2 & $-$63.41 & $-$51.85 & $-$58.56 & 10/10 & 98 \\
+ &  & TimesFM 2.5 & $-$26.35 & $-$22.14 & $-$30.77 & 10/10 & 104 \\
+ &  & TiRex & $-$34.58 & $-$30.14 & $-$38.24 & 10/10 & 101 \\
+\addlinespace
+Beijing PM10 & 12/12 & Chronos-2 & $-$54.19 & $-$42.69 & $-$51.20 & 10/10 & 99 \\
+ &  & TimesFM 2.5 & $-$22.41 & $-$19.09 & $-$27.94 & 10/10 & 102 \\
+ &  & TiRex & $-$33.69 & $-$26.84 & $-$34.66 & 10/10 & 101 \\
+\addlinespace
+Beijing NO$_2$ & 12/12 & Chronos-2 & $-$29.45 & $-$27.13 & $-$36.77 & 10/10 & 106 \\
+ &  & TimesFM 2.5 & $-$19.87 & $-$14.22 & $-$23.43 & 10/10 & 106 \\
+ &  & TiRex & $-$32.41 & $-$22.74 & $-$31.12 & 10/10 & 97 \\
+\bottomrule
+\end{tabular}}
+\end{table}

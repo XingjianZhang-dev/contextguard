@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering
+\caption{ContextGuard with the gate calibrated against the deployed fallback (Proposition~3) relative to the published gate: geometric change (\%) over all cells of each set, and the largest absolute MSE change of any configuration. Activation decisions are identical in all 540 runs.}
+\label{tab:s-depcal}
+\small
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lrrrrr}
+\toprule
+Set & Cells & MSE & MAE & QL & Max config. \\
+\midrule
+Primary (Chronos-2, TimesFM 2.5) & 160 & +0.03 & +0.03 & +0.03 & 0.16 \\
+Primary (TiRex) & 80 & +0.04 & +0.03 & +0.02 & 0.19 \\
+Held-out (three forecasters) & 180 & +0.24 & +0.12 & +0.16 & 1.42 \\
+New data sources (three forecasters) & 120 & +0.02 & +0.03 & +0.04 & 0.08 \\
+\bottomrule
+\end{tabular}}
+\end{table}

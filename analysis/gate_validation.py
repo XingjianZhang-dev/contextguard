@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Out-of-sample validation of the calibration gate (Section 5.6, Supplementary Table S12b).
+"""Out-of-sample validation of the calibration gate (Section 5.6, Supplementary Table S14).
 
 1. Cross-fitting: activation decisions of the cross-fitted gate (weight on the first half of each
    calibration segment, improvement on the second half) against the published gate, and the effect of
    the cross-fitted gate on the forecasts.
 2. Test-context reconstruction: because dropout is applied to observed test contexts, the true values of
    a failed channel are known. For every active channel, the mean squared reconstruction error of gated
-   ContextGuard is compared with that of the pooled-mean fallback over all windows where the channel
-   failed. Reconstruction does not depend on the forecaster; the Chronos-2 runs are used.
+   ContextGuard is compared with that of the deployed complete-outage fallback (the training-prefix
+   location, zero in standardized units; Eq. 6) over all windows where the channel failed. The comparison
+   with the pooled-mean baseline of the calibration is reported alongside. Reconstruction does not depend
+   on the forecaster; the Chronos-2 runs are used.
 
 Output: ``results/summaries/gate_validation.json``.
 """
@@ -45,8 +47,9 @@ def crossfit_agreement(name: str) -> dict:
     }
 
 
-def reconstruction(name: str, model: str = "chronos2") -> dict:
-    method_err, pooled_err = defaultdict(list), defaultdict(list)
+def reconstruction(name: str, baseline: str = "rec_zero", model: str = "chronos2") -> dict:
+    """``baseline``: ``rec_zero`` (deployed fallback) or ``rec_pooled`` (pooled-mean baseline of the calibration)."""
+    method_err, baseline_err = defaultdict(list), defaultdict(list)
     for key, r in runs(name).items():
         if key[1] != model or key[4] != "contextguard_adaptive":
             continue
@@ -56,9 +59,9 @@ def reconstruction(name: str, model: str = "chronos2") -> dict:
             sel = z["dropped"][:, ch] & np.isfinite(z["rec_method"][:, ch])
             if sel.any():
                 method_err[(key[0], int(ch))].extend(z["rec_method"][sel, ch].tolist())
-                pooled_err[(key[0], int(ch))].extend(z["rec_pooled"][sel, ch].tolist())
+                baseline_err[(key[0], int(ch))].extend(z[baseline][sel, ch].tolist())
     units = sorted(method_err)
-    ratio = {u: float(np.mean(method_err[u]) / np.mean(pooled_err[u])) for u in units}
+    ratio = {u: float(np.mean(method_err[u]) / np.mean(baseline_err[u])) for u in units}
     by_dataset = defaultdict(list)
     for (ds, _), v in ratio.items():
         by_dataset[ds].append(math.log(v))
@@ -86,11 +89,15 @@ def main() -> None:
     for name in ("primary", "heldout"):
         cf = crossfit_agreement(name)
         rec = reconstruction(name)
-        out[name] = {"crossfit_agreement": cf, "test_context_reconstruction": rec}
+        out[name] = {
+            "crossfit_agreement": cf,
+            "test_context_reconstruction": rec,
+            "test_context_reconstruction_pooled_mean": reconstruction(name, "rec_pooled"),
+        }
         print(
             f"[{name}] cross-fitted gate agrees on {cf['agree']}/{cf['channels']} channels; "
-            f"gated reconstruction beats the fallback on {rec['better_than_fallback']}/{rec['active_channels']} "
-            f"active channels, geometric ratio {rec['geometric_mean_ratio']:.3f} "
+            f"gated reconstruction beats the deployed fallback on {rec['better_than_fallback']}/"
+            f"{rec['active_channels']} active channels, geometric ratio {rec['geometric_mean_ratio']:.3f} "
             f"[{rec['dataset_cluster_ci95'][0]:.3f}, {rec['dataset_cluster_ci95'][1]:.3f}]"
         )
     s = compare(metrics("primary"), "contextguard_crossfit", "contextguard_adaptive")
