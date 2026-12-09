@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """LaTeX tables of the revised paper, generated from ``results/summaries``.
 
-table_estimators.tex   Table 4   cross-channel estimators and the calibration gate
-table_recovery.tex     Table 5   dropout loss and recovered fraction per dataset
-table_breadth.tex      Table 6   held-out configurations and TiRex
-table_s_holm.tex       Supplementary: Holm-adjusted Wilcoxon tests
-table_s_gate.tex       Supplementary: calibration gate per channel
-table_s_channels.tex   Supplementary: channel-level recovery (TimesFM 2.5)
+table_estimators.tex   Table 3     cross-channel estimators and the calibration gate
+table_recovery.tex     Table 4     dropout loss and recovered fraction per dataset
+table_breadth.tex      Table 5     held-out configurations and TiRex
+table_s_holm.tex       Table S13   Holm-adjusted Wilcoxon tests
+table_s_gate.tex       Table S14   calibration gate per channel (test ratios against the deployed fallback)
+table_s_channels.tex   Table S15   channel-level recovery (TimesFM 2.5)
+
+The tables of the second revision are written by ``analysis/second_revision/tables.py``.
 """
 
 from __future__ import annotations

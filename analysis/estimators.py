@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Classical cross-channel estimators and the calibration gate (Section 5.5, Table 4, Fig. 3).
+"""Classical cross-channel estimators and the calibration gate (Section 5.5, Table 3, Fig. 3).
 
 Paired comparisons on the 160 primary cells (Chronos-2, TimesFM 2.5) and on the 80 TiRex cells of the
 primary configurations. Output: ``results/summaries/estimators.json``.

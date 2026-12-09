@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Held-out configurations, a third forecaster and native missing-value input (Section 5.8, Table 6, Fig. 5C).
+"""Held-out configurations, a third forecaster and native missing-value input (Section 5.8, Table 5, Fig. 5C).
 
 Sets: six hourly GIFT-Eval configurations with Chronos-2, TimesFM 2.5 and TiRex (180 cells), and TiRex on
 the eight primary configurations (80 cells). Native missing-value input passes the failed channel to the
