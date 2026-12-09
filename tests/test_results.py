@@ -53,10 +53,13 @@ def test_gate_validation():
     g = load("gate_validation.json")
     p, h = g["primary"], g["heldout"]
     assert (p["crossfit_agreement"]["agree"], p["crossfit_agreement"]["channels"]) == (49, 50)
-    rec = p["test_context_reconstruction"]
-    assert (rec["better_than_fallback"], rec["active_channels"]) == (44, 45)
-    assert round(rec["geometric_mean_ratio"], 3) == 0.108
-    assert [round(v, 3) for v in rec["dataset_cluster_ci95"]] == [0.013, 0.367]
+    rec = p["test_context_reconstruction"]  # against the deployed fallback
+    assert (rec["better_than_fallback"], rec["active_channels"]) == (43, 45)
+    assert round(rec["geometric_mean_ratio"], 3) == 0.117
+    assert [round(v, 3) for v in rec["dataset_cluster_ci95"]] == [0.013, 0.381]
+    pooled = p["test_context_reconstruction_pooled_mean"]  # against the pooled-mean baseline of the calibration
+    assert (pooled["better_than_fallback"], pooled["active_channels"]) == (44, 45)
+    assert round(pooled["geometric_mean_ratio"], 3) == 0.108
     assert (h["crossfit_agreement"]["agree"], h["crossfit_agreement"]["channels"]) == (44, 46)
     assert (
         h["test_context_reconstruction"]["better_than_fallback"],
