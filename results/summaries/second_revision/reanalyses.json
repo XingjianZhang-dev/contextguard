@@ -1,0 +1,825 @@
+{
+ "by_forecaster": {
+  "heldout": {
+   "chronos2": {
+    "change": -29.05,
+    "ci": [
+     -37.96,
+     -18.33
+    ],
+    "losses": 0,
+    "n": 60,
+    "ties": 0,
+    "wins": 60
+   },
+   "timesfm25": {
+    "change": -29.22,
+    "ci": [
+     -38.33,
+     -18.3
+    ],
+    "losses": 0,
+    "n": 60,
+    "ties": 0,
+    "wins": 60
+   },
+   "tirex": {
+    "change": -25.24,
+    "ci": [
+     -36.58,
+     -11.8
+    ],
+    "losses": 4,
+    "n": 60,
+    "ties": 0,
+    "wins": 56
+   }
+  },
+  "primary": {
+   "chronos2": {
+    "change": -39.15,
+    "ci": [
+     -55.99,
+     -18.39
+    ],
+    "losses": 1,
+    "n": 80,
+    "ties": 0,
+    "wins": 79
+   },
+   "timesfm25": {
+    "change": -36.6,
+    "ci": [
+     -51.44,
+     -18.58
+    ],
+    "losses": 2,
+    "n": 80,
+    "ties": 0,
+    "wins": 78
+   }
+  },
+  "tirex": {
+   "tirex": {
+    "change": -35.15,
+    "ci": [
+     -49.77,
+     -18.03
+    ],
+    "losses": 3,
+    "n": 80,
+    "ties": 0,
+    "wins": 77
+   }
+  }
+ },
+ "estimators_by_dataset": {
+  "heldout": {
+   "all": {
+    "lw_gated": {
+     "change": -0.6,
+     "ci": [
+      -1.54,
+      -0.04
+     ],
+     "losses": 42,
+     "n": 180,
+     "ties": 0,
+     "wins": 138
+    },
+    "ridge_gated": {
+     "change": -6.72,
+     "ci": [
+      -14.12,
+      0.05
+     ],
+     "losses": 64,
+     "n": 180,
+     "ties": 0,
+     "wins": 116
+    }
+   },
+   "datasets": {
+    "bitbrains_fast_H": {
+     "channels": 2,
+     "lw_gated": -0.0,
+     "lw_shrinkage": 0.0002160370528869915,
+     "ridge_gated": -0.0,
+     "ridge_lambda": 0.0001
+    },
+    "bitbrains_rnd_H": {
+     "channels": 2,
+     "lw_gated": -0.0,
+     "lw_shrinkage": 0.0007581620344644688,
+     "ridge_gated": 0.0,
+     "ridge_lambda": 0.0001
+    },
+    "bizitobs_l2c_H": {
+     "channels": 7,
+     "lw_gated": 0.01,
+     "lw_shrinkage": 0.0013775042158815705,
+     "ridge_gated": -0.21,
+     "ridge_lambda": 0.03
+    },
+    "ett1_H": {
+     "channels": 7,
+     "lw_gated": -0.48,
+     "lw_shrinkage": 0.0021616957045208643,
+     "ridge_gated": 0.23,
+     "ridge_lambda": 0.0001
+    },
+    "ett2_H": {
+     "channels": 7,
+     "lw_gated": -0.26,
+     "lw_shrinkage": 0.0024351525482771115,
+     "ridge_gated": -16.98,
+     "ridge_lambda": 1.0
+    },
+    "jena_H": {
+     "channels": 21,
+     "lw_gated": -2.81,
+     "lw_shrinkage": 0.019178472599186494,
+     "ridge_gated": -20.65,
+     "ridge_lambda": 3.0
+    }
+   }
+  },
+  "primary": {
+   "all": {
+    "lw_gated": {
+     "change": -1.36,
+     "ci": [
+      -4.0,
+      -0.01
+     ],
+     "losses": 66,
+     "n": 160,
+     "ties": 0,
+     "wins": 94
+    },
+    "ridge_gated": {
+     "change": -3.1,
+     "ci": [
+      -8.88,
+      -0.02
+     ],
+     "losses": 55,
+     "n": 160,
+     "ties": 0,
+     "wins": 105
+    }
+   },
+   "datasets": {
+    "bitbrains_fast_5T": {
+     "channels": 2,
+     "lw_gated": 0.0,
+     "lw_shrinkage": 8.912941921058257e-05,
+     "ridge_gated": -0.02,
+     "ridge_lambda": 0.0001
+    },
+    "bitbrains_rnd_5T": {
+     "channels": 2,
+     "lw_gated": 0.0,
+     "lw_shrinkage": 0.0003477350010847026,
+     "ridge_gated": -0.0,
+     "ridge_lambda": 0.0001
+    },
+    "bizitobs_application": {
+     "channels": 2,
+     "lw_gated": -0.03,
+     "lw_shrinkage": 0.0013841523622405497,
+     "ridge_gated": -0.55,
+     "ridge_lambda": 0.03
+    },
+    "bizitobs_l2c_5T": {
+     "channels": 7,
+     "lw_gated": -0.01,
+     "lw_shrinkage": 0.0004297312331103145,
+     "ridge_gated": -0.37,
+     "ridge_lambda": 0.03
+    },
+    "bizitobs_service": {
+     "channels": 2,
+     "lw_gated": -0.0,
+     "lw_shrinkage": 0.001007939848969984,
+     "ridge_gated": 0.0,
+     "ridge_lambda": 0.0001
+    },
+    "ett1_15T": {
+     "channels": 7,
+     "lw_gated": -0.62,
+     "lw_shrinkage": 0.0019272737734390912,
+     "ridge_gated": 0.33,
+     "ridge_lambda": 0.0001
+    },
+    "ett2_15T": {
+     "channels": 7,
+     "lw_gated": -0.13,
+     "lw_shrinkage": 0.002032691668356665,
+     "ridge_gated": -1.36,
+     "ridge_lambda": 0.03
+    },
+    "jena_10T": {
+     "channels": 21,
+     "lw_gated": -9.7,
+     "lw_shrinkage": 0.017934359553709863,
+     "ridge_gated": -20.74,
+     "ridge_lambda": 0.1
+    }
+   }
+  },
+  "tirex": {
+   "all": {
+    "lw_gated": {
+     "change": -1.22,
+     "ci": [
+      -3.67,
+      0.02
+     ],
+     "losses": 34,
+     "n": 80,
+     "ties": 0,
+     "wins": 46
+    },
+    "ridge_gated": {
+     "change": -2.78,
+     "ci": [
+      -8.32,
+      0.09
+     ],
+     "losses": 28,
+     "n": 80,
+     "ties": 0,
+     "wins": 52
+    }
+   },
+   "datasets": {
+    "bitbrains_fast_5T": {
+     "channels": 2,
+     "lw_gated": -0.01,
+     "lw_shrinkage": 8.912941921058257e-05,
+     "ridge_gated": -0.02,
+     "ridge_lambda": 0.0001
+    },
+    "bitbrains_rnd_5T": {
+     "channels": 2,
+     "lw_gated": 0.0,
+     "lw_shrinkage": 0.0003477350010847026,
+     "ridge_gated": -0.0,
+     "ridge_lambda": 0.0001
+    },
+    "bizitobs_application": {
+     "channels": 2,
+     "lw_gated": 0.16,
+     "lw_shrinkage": 0.0013841523622405497,
+     "ridge_gated": 0.08,
+     "ridge_lambda": 0.03
+    },
+    "bizitobs_l2c_5T": {
+     "channels": 7,
+     "lw_gated": 0.0,
+     "lw_shrinkage": 0.0004297312331103145,
+     "ridge_gated": -0.09,
+     "ridge_lambda": 0.03
+    },
+    "bizitobs_service": {
+     "channels": 2,
+     "lw_gated": 0.0,
+     "lw_shrinkage": 0.001007939848969984,
+     "ridge_gated": 0.0,
+     "ridge_lambda": 0.0001
+    },
+    "ett1_15T": {
+     "channels": 7,
+     "lw_gated": -0.58,
+     "lw_shrinkage": 0.0019272737734390912,
+     "ridge_gated": 0.28,
+     "ridge_lambda": 0.0001
+    },
+    "ett2_15T": {
+     "channels": 7,
+     "lw_gated": -0.13,
+     "lw_shrinkage": 0.002032691668356665,
+     "ridge_gated": -1.33,
+     "ridge_lambda": 0.03
+    },
+    "jena_10T": {
+     "channels": 21,
+     "lw_gated": -8.82,
+     "lw_shrinkage": 0.017934359553709863,
+     "ridge_gated": -19.34,
+     "ridge_lambda": 0.1
+    }
+   }
+  }
+ },
+ "healthy_channels": {
+  "heldout": {
+   "chronos2": {
+    "mse": {
+     "change": 1.44,
+     "ci": [
+      -0.19,
+      3.48
+     ],
+     "losses": 41,
+     "n": 60,
+     "ties": 0,
+     "wins": 19
+    },
+    "quantile_loss": {
+     "change": -0.14,
+     "ci": [
+      -1.97,
+      1.34
+     ],
+     "losses": 31,
+     "n": 60,
+     "ties": 0,
+     "wins": 29
+    }
+   },
+   "timesfm25": {
+    "mse": {
+     "change": 0.02,
+     "ci": [
+      -0.0,
+      0.05
+     ],
+     "losses": 10,
+     "n": 60,
+     "ties": 40,
+     "wins": 10
+    },
+    "quantile_loss": {
+     "change": 0.11,
+     "ci": [
+      -0.04,
+      0.37
+     ],
+     "losses": 10,
+     "n": 60,
+     "ties": 40,
+     "wins": 10
+    }
+   },
+   "tirex": {
+    "mse": {
+     "change": -0.04,
+     "ci": [
+      -0.13,
+      0.0
+     ],
+     "losses": 0,
+     "n": 60,
+     "ties": 40,
+     "wins": 20
+    },
+    "quantile_loss": {
+     "change": -0.09,
+     "ci": [
+      -0.26,
+      0.0
+     ],
+     "losses": 0,
+     "n": 60,
+     "ties": 40,
+     "wins": 20
+    }
+   }
+  },
+  "primary": {
+   "chronos2": {
+    "mse": {
+     "change": -1.12,
+     "ci": [
+      -3.08,
+      0.94
+     ],
+     "losses": 39,
+     "n": 80,
+     "ties": 0,
+     "wins": 41
+    },
+    "quantile_loss": {
+     "change": -1.26,
+     "ci": [
+      -2.11,
+      -0.41
+     ],
+     "losses": 23,
+     "n": 80,
+     "ties": 0,
+     "wins": 57
+    }
+   },
+   "timesfm25": {
+    "mse": {
+     "change": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "losses": 10,
+     "n": 80,
+     "ties": 70,
+     "wins": 0
+    },
+    "quantile_loss": {
+     "change": 0.0,
+     "ci": [
+      0.0,
+      0.01
+     ],
+     "losses": 10,
+     "n": 80,
+     "ties": 70,
+     "wins": 0
+    }
+   }
+  },
+  "tirex": {
+   "tirex": {
+    "mse": {
+     "change": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "losses": 10,
+     "n": 80,
+     "ties": 70,
+     "wins": 0
+    },
+    "quantile_loss": {
+     "change": 0.0,
+     "ci": [
+      0.0,
+      0.01
+     ],
+     "losses": 10,
+     "n": 80,
+     "ties": 70,
+     "wins": 0
+    }
+   }
+  }
+ },
+ "populations": {
+  "all": {
+   "mae": {
+    "gated_vs_topology": {
+     "change": -31.07,
+     "ci": [
+      -41.24,
+      -18.72
+     ],
+     "losses": 2,
+     "n": 160,
+     "ties": 0,
+     "wins": 158
+    },
+    "gated_vs_ungated": {
+     "change": -1.88,
+     "ci": [
+      -3.18,
+      -0.66
+     ],
+     "losses": 9,
+     "n": 160,
+     "ties": 60,
+     "wins": 91
+    },
+    "ungated_vs_topology": {
+     "change": -29.75,
+     "ci": [
+      -40.25,
+      -17.0
+     ],
+     "losses": 10,
+     "n": 160,
+     "ties": 0,
+     "wins": 150
+    }
+   },
+   "mse": {
+    "gated_vs_topology": {
+     "change": -37.89,
+     "ci": [
+      -53.39,
+      -18.91
+     ],
+     "losses": 3,
+     "n": 160,
+     "ties": 0,
+     "wins": 157
+    },
+    "gated_vs_ungated": {
+     "change": -2.3,
+     "ci": [
+      -4.82,
+      -0.39
+     ],
+     "losses": 22,
+     "n": 160,
+     "ties": 60,
+     "wins": 78
+    },
+    "ungated_vs_topology": {
+     "change": -36.43,
+     "ci": [
+      -52.71,
+      -17.31
+     ],
+     "losses": 6,
+     "n": 160,
+     "ties": 0,
+     "wins": 154
+    }
+   },
+   "quantile_loss": {
+    "gated_vs_topology": {
+     "change": -40.01,
+     "ci": [
+      -50.1,
+      -26.69
+     ],
+     "losses": 0,
+     "n": 160,
+     "ties": 0,
+     "wins": 160
+    },
+    "gated_vs_ungated": {
+     "change": -1.57,
+     "ci": [
+      -2.79,
+      -0.52
+     ],
+     "losses": 13,
+     "n": 160,
+     "ties": 60,
+     "wins": 87
+    },
+    "ungated_vs_topology": {
+     "change": -39.06,
+     "ci": [
+      -49.43,
+      -25.4
+     ],
+     "losses": 0,
+     "n": 160,
+     "ties": 0,
+     "wins": 160
+    }
+   }
+  },
+  "gated_vs_ungated_mse_by_dataset": {
+   "bitbrains_fast_5T": 0.0,
+   "bitbrains_rnd_5T": 0.0,
+   "bizitobs_application": -0.69,
+   "bizitobs_l2c_5T": -1.34,
+   "bizitobs_service": 0.0,
+   "ett1_15T": -9.73,
+   "ett2_15T": -4.67,
+   "jena_10T": -1.51
+  },
+  "severity1": {
+   "mae": {
+    "gated_vs_topology": {
+     "change": -28.36,
+     "ci": [
+      -37.84,
+      -17.4
+     ],
+     "losses": 0,
+     "n": 80,
+     "ties": 0,
+     "wins": 80
+    },
+    "gated_vs_ungated": {
+     "change": -1.56,
+     "ci": [
+      -2.93,
+      -0.42
+     ],
+     "losses": 7,
+     "n": 80,
+     "ties": 30,
+     "wins": 43
+    },
+    "ungated_vs_topology": {
+     "change": -27.23,
+     "ci": [
+      -37.01,
+      -15.61
+     ],
+     "losses": 3,
+     "n": 80,
+     "ties": 0,
+     "wins": 77
+    }
+   },
+   "mse": {
+    "gated_vs_topology": {
+     "change": -35.61,
+     "ci": [
+      -49.93,
+      -18.92
+     ],
+     "losses": 0,
+     "n": 80,
+     "ties": 0,
+     "wins": 80
+    },
+    "gated_vs_ungated": {
+     "change": -2.14,
+     "ci": [
+      -4.63,
+      -0.2
+     ],
+     "losses": 13,
+     "n": 80,
+     "ties": 30,
+     "wins": 37
+    },
+    "ungated_vs_topology": {
+     "change": -34.2,
+     "ci": [
+      -49.14,
+      -16.99
+     ],
+     "losses": 0,
+     "n": 80,
+     "ties": 0,
+     "wins": 80
+    }
+   },
+   "quantile_loss": {
+    "gated_vs_topology": {
+     "change": -37.38,
+     "ci": [
+      -47.42,
+      -25.25
+     ],
+     "losses": 0,
+     "n": 80,
+     "ties": 0,
+     "wins": 80
+    },
+    "gated_vs_ungated": {
+     "change": -1.48,
+     "ci": [
+      -2.81,
+      -0.39
+     ],
+     "losses": 9,
+     "n": 80,
+     "ties": 30,
+     "wins": 41
+    },
+    "ungated_vs_topology": {
+     "change": -36.43,
+     "ci": [
+      -46.83,
+      -23.87
+     ],
+     "losses": 0,
+     "n": 80,
+     "ties": 0,
+     "wins": 80
+    }
+   }
+  },
+  "severity3": {
+   "mae": {
+    "gated_vs_topology": {
+     "change": -33.68,
+     "ci": [
+      -45.29,
+      -19.77
+     ],
+     "losses": 2,
+     "n": 80,
+     "ties": 0,
+     "wins": 78
+    },
+    "gated_vs_ungated": {
+     "change": -2.2,
+     "ci": [
+      -4.0,
+      -0.74
+     ],
+     "losses": 2,
+     "n": 80,
+     "ties": 30,
+     "wins": 48
+    },
+    "ungated_vs_topology": {
+     "change": -32.18,
+     "ci": [
+      -44.12,
+      -17.84
+     ],
+     "losses": 7,
+     "n": 80,
+     "ties": 0,
+     "wins": 73
+    }
+   },
+   "mse": {
+    "gated_vs_topology": {
+     "change": -40.08,
+     "ci": [
+      -57.41,
+      -17.9
+     ],
+     "losses": 3,
+     "n": 80,
+     "ties": 0,
+     "wins": 77
+    },
+    "gated_vs_ungated": {
+     "change": -2.45,
+     "ci": [
+      -5.84,
+      -0.24
+     ],
+     "losses": 9,
+     "n": 80,
+     "ties": 30,
+     "wins": 41
+    },
+    "ungated_vs_topology": {
+     "change": -38.58,
+     "ci": [
+      -56.5,
+      -16.55
+     ],
+     "losses": 6,
+     "n": 80,
+     "ties": 0,
+     "wins": 74
+    }
+   },
+   "quantile_loss": {
+    "gated_vs_topology": {
+     "change": -42.53,
+     "ci": [
+      -53.8,
+      -28.2
+     ],
+     "losses": 0,
+     "n": 80,
+     "ties": 0,
+     "wins": 80
+    },
+    "gated_vs_ungated": {
+     "change": -1.65,
+     "ci": [
+      -3.45,
+      -0.23
+     ],
+     "losses": 4,
+     "n": 80,
+     "ties": 30,
+     "wins": 46
+    },
+    "ungated_vs_topology": {
+     "change": -41.57,
+     "ci": [
+      -52.97,
+      -27.04
+     ],
+     "losses": 0,
+     "n": 80,
+     "ties": 0,
+     "wins": 80
+    }
+   }
+  }
+ },
+ "ungated_classical": {
+  "lw_ungated": {
+   "change": -3.6,
+   "ci": [
+    -6.89,
+    -0.63
+   ],
+   "losses": 64,
+   "n": 160,
+   "ties": 0,
+   "wins": 96
+  },
+  "ridge_ungated": {
+   "change": -5.06,
+   "ci": [
+    -10.76,
+    -0.68
+   ],
+   "losses": 39,
+   "n": 160,
+   "ties": 0,
+   "wins": 121
+  }
+ }
+}
