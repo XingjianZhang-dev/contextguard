@@ -1,0 +1,30 @@
+\begin{table}[H]
+\centering
+\caption{ContextGuard and the gated classical estimators by dataset. $\lambda$: ridge penalty selected by chronological validation inside the fit segment (ContextGuard uses $10^{-3}$); LW: Ledoit--Wolf shrinkage intensity. Forecast columns: geometric MSE change of gated ContextGuard relative to gated ridge and gated Ledoit--Wolf (negative favors ContextGuard), pooled over the forecasters of each set (Chronos-2 and TimesFM 2.5 on the primary configurations, 20 cells; all three on the held-out configurations, 30 cells) and for TiRex on the primary configurations (10 cells). Reconstruction columns: error of each estimator relative to ContextGuard on test contexts with one channel removed over the whole context (geometric mean over channels).}
+\label{tab:s-estimators}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & & & & \multicolumn{2}{c}{All forecasters} & \multicolumn{2}{c}{TiRex (primary)} & \multicolumn{2}{c}{Reconstruction} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Dataset & $C$ & $\lambda$ & LW & vs ridge & vs LW & vs ridge & vs LW & ridge & LW \\
+\midrule
+ETT1 & 7 & 0.0001 & 0.0019 & 0.33 & $-$0.62 & 0.28 & $-$0.58 & 0.97 & 1.05 \\
+ETT2 & 7 & 0.03 & 0.0020 & $-$1.36 & $-$0.13 & $-$1.33 & $-$0.13 & 1.20 & 1.02 \\
+Jena & 21 & 0.1 & 0.0179 & $-$20.74 & $-$9.70 & $-$19.34 & $-$8.82 & 10.41 & 4.02 \\
+Bitbrains Fast & 2 & 0.0001 & 0.0001 & $-$0.02 & 0.00 & $-$0.02 & $-$0.01 & 1.00 & 1.00 \\
+Bitbrains RND & 2 & 0.0001 & 0.0003 & $-$0.00 & 0.00 & $-$0.00 & 0.00 & 1.00 & 1.00 \\
+BizITObs App & 2 & 0.03 & 0.0014 & $-$0.55 & $-$0.03 & 0.08 & 0.16 & 1.02 & 1.00 \\
+BizITObs Service & 2 & 0.0001 & 0.0010 & 0.00 & $-$0.00 & 0.00 & 0.00 & 1.00 & 1.00 \\
+BizITObs L2C & 7 & 0.03 & 0.0004 & $-$0.37 & $-$0.01 & $-$0.09 & 0.00 & 1.03 & 1.00 \\
+\midrule
+ETT1 (H) & 7 & 0.0001 & 0.0022 & 0.23 & $-$0.48 & -- & -- & 0.96 & 1.07 \\
+ETT2 (H) & 7 & 1 & 0.0024 & $-$16.98 & $-$0.26 & -- & -- & 2.23 & 1.02 \\
+Jena (H) & 21 & 3 & 0.0192 & $-$20.65 & $-$2.81 & -- & -- & 71.67 & 5.66 \\
+Bitbrains Fast (H) & 2 & 0.0001 & 0.0002 & $-$0.00 & $-$0.00 & -- & -- & 1.00 & 1.00 \\
+Bitbrains RND (H) & 2 & 0.0001 & 0.0008 & 0.00 & $-$0.00 & -- & -- & 0.99 & 1.02 \\
+BizITObs L2C (H) & 7 & 0.03 & 0.0014 & $-$0.21 & 0.01 & -- & -- & 1.01 & 1.00 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\caption{Forecasts of the healthy channels (channels not dropped in a cell): geometric change of their MSE and quantile loss under ContextGuard relative to topology, with dataset-cluster 95\% intervals; ``identical'' counts cells whose healthy-channel losses are exactly equal.}
+\label{tab:s-healthy}
+\small
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{llrlll}
+\toprule
+Set & Forecaster & Cells & MSE (\%) & QL (\%) & Identical \\
+\midrule
+Primary & Chronos-2 & 80 & $-$1.12 [$-$3.08, 0.94] & $-$1.26 [$-$2.11, $-$0.41] & 0 \\
+Primary & TimesFM 2.5 & 80 & 0.00 [0.00, 0.00] & 0.00 [0.00, 0.01] & 70 \\
+Held-out & Chronos-2 & 60 & 1.44 [$-$0.19, 3.48] & $-$0.14 [$-$1.97, 1.34] & 0 \\
+Held-out & TimesFM 2.5 & 60 & 0.02 [$-$0.00, 0.05] & 0.11 [$-$0.04, 0.37] & 40 \\
+Held-out & TiRex & 60 & $-$0.04 [$-$0.13, 0.00] & $-$0.09 [$-$0.26, 0.00] & 40 \\
+Primary & TiRex & 80 & 0.00 [0.00, 0.00] & 0.00 [0.00, 0.01] & 70 \\
+\bottomrule
+\end{tabular}}
+\end{table}

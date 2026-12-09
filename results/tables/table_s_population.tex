@@ -1,0 +1,23 @@
+\begin{table}[H]
+\centering
+\caption{Gated and ungated ContextGuard on each population of primary cells. Changes are geometric and relative to topology (ungated, gated) or to ungated ContextGuard (gate effect, with dataset-cluster 95\% interval); ``lost'' counts cells in which repair is worse than topology. Section~5.3 of the R1 manuscript reported the 50\% rows, Table~3 the all-cell rows.}
+\label{tab:s-population}
+\small
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{llrrrrrl}
+\toprule
+Population & Cells & Loss & Ungated (\%) & Lost & Gated (\%) & Lost & Gate effect (\%) \\
+\midrule
+10\% dropout (severity 1) & 80 & MSE & $-$34.20 & 0 & $-$35.61 & 0 & $-$2.14 [$-$4.63, $-$0.20] \\
+ &  & MAE & $-$27.23 & 3 & $-$28.36 & 0 & $-$1.56 [$-$2.93, $-$0.42] \\
+ &  & QL & $-$36.43 & 0 & $-$37.38 & 0 & $-$1.48 [$-$2.81, $-$0.39] \\
+\addlinespace
+50\% dropout (severity 3) & 80 & MSE & $-$38.58 & 6 & $-$40.08 & 3 & $-$2.45 [$-$5.84, $-$0.24] \\
+ &  & MAE & $-$32.18 & 7 & $-$33.68 & 2 & $-$2.20 [$-$4.00, $-$0.74] \\
+ &  & QL & $-$41.57 & 0 & $-$42.53 & 0 & $-$1.65 [$-$3.45, $-$0.23] \\
+\addlinespace
+All primary cells & 160 & MSE & $-$36.43 & 6 & $-$37.89 & 3 & $-$2.30 [$-$4.82, $-$0.39] \\
+ &  & MAE & $-$29.75 & 10 & $-$31.07 & 2 & $-$1.88 [$-$3.18, $-$0.66] \\
+ &  & QL & $-$39.06 & 0 & $-$40.01 & 0 & $-$1.57 [$-$2.79, $-$0.52] \\
+\bottomrule
+\end{tabular}}
+\end{table}

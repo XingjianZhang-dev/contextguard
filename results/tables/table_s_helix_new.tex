@@ -1,0 +1,25 @@
+\begin{table}[H]
+\centering
+\caption{ContextGuard relative to HELIX beyond the primary configurations (Chronos-2 and TimesFM 2.5, both dropout severities, five fault seeds): geometric MSE change (\%, negative favors ContextGuard) and cells won, against HELIX trained with the extended budget (100 epochs, patience 10) and with the published recipe (seed 2021 for both). HELIX's leakage-free training windows cannot be constructed on the Bitbrains Fast (H), Bitbrains RND (H) and BizITObs L2C (H) training prefixes with the settings of Table~\ref{tab:s-helix}.}
+\label{tab:s-helix-new}
+\small
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{Extended HELIX} & \multicolumn{2}{c}{Published recipe} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Dataset & Cells & MSE (\%) & Wins & MSE (\%) & Wins \\
+\midrule
+ETT1 (H) & 20 & $-$20.80 & 20 & $-$28.56 & 20 \\
+ETT2 (H) & 20 & $-$19.79 & 20 & $-$19.79 & 20 \\
+Jena (H) & 20 & $-$33.64 & 20 & $-$42.47 & 20 \\
+\midrule
+Appliances & 20 & $-$48.09 & 20 & $-$48.09 & 20 \\
+Beijing PM2.5 & 20 & $-$8.74 & 20 & $-$10.43 & 20 \\
+Beijing PM10 & 20 & $-$4.90 & 20 & $-$4.31 & 16 \\
+Beijing NO$_2$ & 20 & 0.97 & 7 & 1.24 & 5 \\
+\midrule
+Held-out (three configurations) & 60 & $-$25.02 & 60 & $-$30.92 & 60 \\
+New sensor networks & 80 & $-$17.88 & 67 & $-$18.08 & 61 \\
+\bottomrule
+\end{tabular}}
+\end{table}
