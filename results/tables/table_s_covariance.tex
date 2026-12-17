@@ -1,0 +1,33 @@
+\begin{table}[H]
+\centering
+\caption{Numerical diagnostics of the pairwise covariance (Section~3.2). Missing: share of fit-segment rows with at least one missing entry; $\lambda_{\min}$: smallest eigenvalue of the pairwise matrix before and after the diagonal and $10^{-6}I$ steps; $\lambda_{\max}$: largest eigenvalue of the stored matrix; $\kappa$: largest condition number of the systems $\Sigma_{O,O}+\lambda I$ with one channel missing (it bounds the condition number for every combination of failed channels); residual: largest relative residual of these solves; single: largest relative difference of the test-context reconstruction error between single and double precision; negative: eigenvalues that a projection onto the positive semidefinite cone would clip.}
+\label{tab:s-covariance}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lrrrrrrrrr}
+\toprule
+Dataset & $C$ & Missing (\%) & $\lambda_{\min}$ pairwise & $\lambda_{\min}$ stored & $\lambda_{\max}$ & $\kappa$ & Residual & Single & Negative \\
+\midrule
+ETT1 & 7 & 0.00 & $5.8\times10^{-3}$ & $5.8\times10^{-3}$ & 2.46 & 343 & $4.1\times10^{-16}$ & $2.4\times10^{-6}$ & 0 \\
+ETT2 & 7 & 0.00 & 0.0356 & 0.0356 & 3.06 & 83.2 & $2.6\times10^{-16}$ & $1.2\times10^{-6}$ & 0 \\
+Jena & 21 & 0.01 & $2.3\times10^{-7}$ & $1.2\times10^{-6}$ & 9.38 & $9.4\times10^{3}$ & $2.6\times10^{-15}$ & $1.1\times10^{-4}$ & 0 \\
+Bitbrains Fast & 2 & 5.01 & $7.5\times10^{-4}$ & $7.5\times10^{-4}$ & 1.95 & 1 & 0 & $1.7\times10^{-8}$ & 0 \\
+Bitbrains RND & 2 & 16.92 & $1.6\times10^{-4}$ & $1.7\times10^{-4}$ & 2.04 & 1 & 0 & $2.9\times10^{-7}$ & 0 \\
+BizITObs App & 2 & 0.00 & 0.0674 & 0.0674 & 1.95 & 1 & 0 & $3.2\times10^{-8}$ & 0 \\
+BizITObs Service & 2 & 0.00 & 0.789 & 0.789 & 1.23 & 1 & 0 & $3.5\times10^{-9}$ & 0 \\
+BizITObs L2C & 7 & 0.00 & 0.0311 & 0.0311 & 4.66 & 136 & $2.9\times10^{-16}$ & $1.7\times10^{-7}$ & 0 \\
+\midrule
+ETT1 (H) & 7 & 0.00 & $5.1\times10^{-3}$ & $5.1\times10^{-3}$ & 2.54 & 380 & $1.2\times10^{-15}$ & $3.5\times10^{-6}$ & 0 \\
+ETT2 (H) & 7 & 0.00 & 0.0293 & 0.0293 & 2.97 & 98 & $2.3\times10^{-16}$ & $1.5\times10^{-6}$ & 0 \\
+Jena (H) & 21 & 0.02 & $4.0\times10^{-8}$ & $1.0\times10^{-6}$ & 9.97 & $1.0\times10^{4}$ & $2.4\times10^{-15}$ & $8.2\times10^{-5}$ & 0 \\
+Bitbrains Fast (H) & 2 & 5.04 & $1.0\times10^{-3}$ & $1.0\times10^{-3}$ & 1.98 & 1 & 0 & $1.8\times10^{-8}$ & 0 \\
+Bitbrains RND (H) & 2 & 17.83 & $2.0\times10^{-4}$ & $2.0\times10^{-4}$ & 2.05 & 1 & 0 & $1.0\times10^{-6}$ & 0 \\
+BizITObs L2C (H) & 7 & 0.00 & 0.0231 & 0.0231 & 4.70 & 177 & $1.6\times10^{-16}$ & $2.5\times10^{-7}$ & 0 \\
+\midrule
+Appliances & 27 & 0.00 & $1.5\times10^{-3}$ & $1.5\times10^{-3}$ & 7.02 & $2.8\times10^{3}$ & $2.1\times10^{-15}$ & $1.7\times10^{-6}$ & 0 \\
+Beijing PM2.5 & 12 & 18.88 & 0.0233 & 0.0233 & 10.78 & 411 & $1.2\times10^{-16}$ & $2.0\times10^{-7}$ & 0 \\
+Beijing PM10 & 12 & 13.51 & 0.0553 & 0.0553 & 10.25 & 169 & $1.8\times10^{-16}$ & $1.0\times10^{-7}$ & 0 \\
+Beijing NO$_2$ & 12 & 27.15 & 0.0644 & 0.0644 & 9.15 & 132 & $2.0\times10^{-16}$ & $8.5\times10^{-8}$ & 0 \\
+\bottomrule
+\end{tabular}}
+\end{table}

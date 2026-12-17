@@ -40,9 +40,10 @@ class ContextGuard:
 
     @property
     def gate_(self) -> dict[str, np.ndarray]:
-        """Per-channel calibration quantities: weight ``a``, improvement ``I``, gate ``g``, count ``n``."""
+        """Per-channel calibration quantities: weight ``a``, improvement ``I``, gate ``g``, count ``n``, and the
+        diagnostic ``D``, the reduction of the deployed fallback's calibration error (Proposition 3)."""
         s = self._check()
-        return {"a": s.weight, "I": s.improvement, "g": s.gate, "n": s.count}
+        return {"a": s.weight, "I": s.improvement, "g": s.gate, "n": s.count, "D": s.deployed_improvement}
 
     # ------------------------------------------------------------------ repair
     def repair(

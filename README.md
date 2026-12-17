@@ -12,7 +12,8 @@ peers *before* an unchanged probabilistic forecaster is called. It estimates reg
 structure on an early training segment, calibrates a bounded per-channel weight on a later segment, and
 activates recovery only when the calibrated improvement over the pooled-mean fallback clears a fixed
 threshold. Observed coordinates and clean contexts are returned unchanged by construction, the wrapper
-has no trainable parameters, and it works in front of any forecaster.
+is fitted in closed form from historical data without gradient-based training, and it works in front of
+any forecaster.
 
 ![Graphical abstract](results/figures/graphical_abstract.png)
 
@@ -38,19 +39,29 @@ Geometric mean changes over paired cells; every dataset-cluster bootstrap interv
   than temporal filling; gated ContextGuard is the most accurate configuration.
 * **The gate transfers out of sample.** A cross-fitted gate reproduces 49 of 50 activation decisions,
   and on test contexts gated reconstruction beats the deployed fallback on 43 of 45 active channels
-  (geometric error ratio 0.117). Calibrating the gate against the deployed fallback instead of the
-  fit-segment mean gives the same activation decisions in all 540 ContextGuard cells.
+  (geometric error ratio 0.117). Relative to the deployed fallback, every one of the 146 active channels of
+  the 18 configurations keeps the activation margin on the calibration rows (Proposition 3), and calibrating
+  the gate against the deployed fallback instead of the fit-segment mean gives the same activation decisions
+  in all 540 ContextGuard cells.
 * **Healthy channels.** For channel-independent forecasters, repair leaves the forecasts of the channels
   that did not fail unchanged, apart from windows in which such a channel has natural gaps of its own.
   For Chronos-2, which shares information across channels, a dead channel
   raises the MSE of its peers by 19–138% on the three Beijing networks, and ContextGuard removes almost
   all of that degradation.
+* **Weight and threshold.** The gate combines a clipped weight and a threshold. On the 160 primary cells each
+  component alone reproduces the gain of the gate (MSE −2.28% with the weight, −2.50% with the threshold,
+  −2.30% with both, relative to ungated repair), and the complete gate is statistically indistinguishable
+  from either.
+* **Fixed weights under joint failures.** With up to half of the channels failed together, the gated repair
+  beats the fallback for 88–100% of the active channel–set pairs, with an error within 10% of a gate
+  recalibrated for each set of failed channels.
 * **The gain is predictable before deployment.** The recovered fraction of dropout-induced loss follows
   the reconstruction accuracy of the failed channel (Spearman ρ = 0.96) and is predicted by the
   training-only calibration improvement (ρ = 0.95 across dataset–forecaster pairs).
 * **Native missing-value inputs are no substitute.** Passing the failed channel as missing values
   yields degenerate intervals (Chronos-2), no recovery (TiRex) or an error (TimesFM 2.5).
-* **Cost.** +1.08% median end-to-end time, no change in peak memory, zero trainable parameters.
+* **Cost.** +1.08% median end-to-end time, no change in peak memory, no gradient-trained parameters; the
+  closed-form fit takes less than half a second of CPU time per configuration.
 
 ## Installation
 
@@ -70,6 +81,7 @@ from contextguard import ContextGuard
 # train: (time, channels) training history, NaN where values are missing; or a list of such arrays
 guard = ContextGuard().fit(train)
 print(guard.gate_["g"])  # per-channel gate: 0 means the channel is never reconstructed
+print(guard.gate_["D"])  # share of the deployed fallback's calibration error removed by the repair
 
 context = latest_window.copy()  # (length, channels) or (batch, length, channels)
 context[:, failed_channel] = np.nan  # a dead sensor
@@ -88,14 +100,16 @@ experiments/
   evaluate.py            revision evaluator (estimators, cross-fitted gate, TiRex, native missing input)
   run_revision.sh        the four revision experiment sets
   second_revision/       new data sources, calibration against the deployed fallback, HELIX training budget
+  third_revision/        the two components of the gate (weight only, threshold only)
   setup_env.sh           pinned forecasting environments
   download_assets.py     pinned GIFT-Eval data and checkpoints, verified by hash
   configs/               configurations, dataset fingerprints and model hashes
   original/              evaluator, matrix runner, HELIX training and audit programs of the original study
 analysis/                every number, table and figure of the paper from the run records
   second_revision/       analyses, tables and figure of the second revision
+  third_revision/        analyses and tables of the third revision
 results/
-  cells/                 per-run metrics of the 3,184 revision runs and the 1,761 second-revision runs
+  cells/                 per-run metrics of the revision, second-revision and third-revision runs
   summaries/             statistical summaries (JSON/CSV)
   tables/                LaTeX tables
   figures/               Figures 1-5, Supplementary Fig. S7 and the graphical abstract
@@ -111,13 +125,15 @@ Three levels, from seconds to a full rerun (details in [docs/reproducing.md](doc
 1. **Tables and figures from the released summaries** (seconds):
    `make tables figures`
 2. **All summaries from the run records** (about 20 minutes on a laptop, no GPU):
-   `make records summaries second-revision tables figures test`
-   The records (manifests and window-level arrays of 1,760 original-study runs, 3,184 revision runs and
-   1,761 second-revision runs, and the HELIX training logs) are archived on Zenodo and verified by checksum.
+   `make records summaries second-revision third-revision tables figures test`
+   The records (manifests and window-level arrays of 1,760 original-study runs, 3,184 revision runs,
+   1,761 second-revision runs and 1,300 third-revision runs, and the HELIX training logs) are archived on
+   Zenodo and verified by checksum.
 3. **Full rerun on a GPU**: `experiments/setup_env.sh`, `python experiments/download_assets.py`, then
    `experiments/run_revision.sh all`; the original study is rerun with
    `experiments/original/scripts/run_gift_matrix.py` and the configurations in `experiments/original/configs`,
-   and the second revision with the scripts in `experiments/second_revision`.
+   and the second and third revisions with the scripts in `experiments/second_revision` and
+   `experiments/third_revision`.
    Every run records its dataset fingerprint and model hash, which must equal the values in
    `experiments/configs/assets.json` and `experiments/configs/new_sources.json`.
 
@@ -142,7 +158,7 @@ from their sources under their original licenses and checked against the recorde
   author    = {Zhang, Xingjian},
   title     = {{ContextGuard}: Reliability-gated repair for frozen time-series foundation models under sensor dropout},
   year      = {2026},
-  version   = {4.0.0},
+  version   = {5.0.0},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.22124598},
   url       = {https://github.com/XingjianZhang-dev/contextguard}

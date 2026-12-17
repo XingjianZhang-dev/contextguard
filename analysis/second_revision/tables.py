@@ -120,7 +120,7 @@ def baseline() -> str:
         if key in (PRIMARY[-1], HELDOUT[-1]):
             rows.append("\\midrule")
     caption = (
-        "Calibration baseline and deployed fallback (Section~3.3, Proposition~3). $|\\mu_j|$: offset of the "
+        "Calibration baseline and deployed fallback (Sections~3.3 and~3.4). $|\\mu_j|$: offset of the "
         "fit-segment mean from the training-prefix mean in standardized units (largest over channels); agree: "
         "channels whose activation decision is the same when the gate is calibrated against the deployed fallback; "
         "$|\\tilde a-\\widehat a|$: largest weight difference over active channels; deployed ratio: largest "
@@ -285,7 +285,7 @@ def depcal() -> str:
         )
     assert d["activation_decisions_identical_in_all_runs"]
     caption = (
-        "ContextGuard with the gate calibrated against the deployed fallback (Proposition~3) relative to the published "
+        "ContextGuard with the gate calibrated against the deployed fallback (Section~3.4) relative to the published "
         "gate: geometric change (\\%) over all cells of each set, and the largest absolute MSE change of any "
         f"configuration. Activation decisions are identical in all {d['runs']} runs."
     )

@@ -1,0 +1,6542 @@
+{
+ "cache_check": {
+  "datasets_models": [
+   "bitbrains_fast_5T|chronos2",
+   "ett1_15T|timesfm25"
+  ],
+  "max_relative_difference": 0.0,
+  "runs_compared": 100
+ },
+ "sets": {
+  "new_sources": {
+   "by_dataset": {
+    "uci_appliances_10T": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -35.68,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -54.97,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -43.26,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -34.56,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -53.84,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -42.5,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -33.8,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -52.58,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -42.18,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -35.53,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -54.82,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -43.22,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": -1.72,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -2.45,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -1.32,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -2.84,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -5.04,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -1.87,
+        "losses": 2,
+        "n": 20,
+        "ties": 0,
+        "wins": 18
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.24,
+        "losses": 2,
+        "n": 20,
+        "ties": 0,
+        "wins": 18
+       },
+       "mse": {
+        "change": -0.34,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "quantile_loss": {
+        "change": -0.07,
+        "losses": 6,
+        "n": 20,
+        "ties": 0,
+        "wins": 14
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": -1.14,
+        "losses": 1,
+        "n": 20,
+        "ties": 0,
+        "wins": 19
+       },
+       "mse": {
+        "change": -2.66,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -0.55,
+        "losses": 5,
+        "n": 20,
+        "ties": 0,
+        "wins": 15
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -2.61,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -4.72,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -1.8,
+        "losses": 1,
+        "n": 20,
+        "ties": 0,
+        "wins": 19
+       }
+      }
+     }
+    },
+    "uci_beijing_no2_H": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -20.94,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -24.81,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -30.42,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -21.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -24.67,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -30.54,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -21.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -24.67,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -30.54,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -20.94,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -24.81,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -30.42,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": 0.07,
+        "losses": 17,
+        "n": 20,
+        "ties": 0,
+        "wins": 3
+       },
+       "mse": {
+        "change": -0.19,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "quantile_loss": {
+        "change": 0.17,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": 0.07,
+        "losses": 17,
+        "n": 20,
+        "ties": 0,
+        "wins": 3
+       },
+       "mse": {
+        "change": -0.19,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "quantile_loss": {
+        "change": 0.17,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.0,
+        "losses": 2,
+        "n": 20,
+        "ties": 16,
+        "wins": 2
+       },
+       "mse": {
+        "change": -0.0,
+        "losses": 2,
+        "n": 20,
+        "ties": 16,
+        "wins": 2
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 2,
+        "n": 20,
+        "ties": 17,
+        "wins": 1
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": 0.07,
+        "losses": 17,
+        "n": 20,
+        "ties": 0,
+        "wins": 3
+       },
+       "mse": {
+        "change": -0.19,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "quantile_loss": {
+        "change": 0.17,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       }
+      }
+     }
+    },
+    "uci_beijing_pm10_H": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -31.9,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -40.38,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -40.7,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -32.27,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -40.47,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -41.02,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -32.27,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -40.47,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -41.02,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -31.9,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -40.38,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -40.7,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": 0.54,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.15,
+        "losses": 12,
+        "n": 20,
+        "ties": 0,
+        "wins": 8
+       },
+       "quantile_loss": {
+        "change": 0.54,
+        "losses": 19,
+        "n": 20,
+        "ties": 0,
+        "wins": 1
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": 0.54,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.15,
+        "losses": 12,
+        "n": 20,
+        "ties": 0,
+        "wins": 8
+       },
+       "quantile_loss": {
+        "change": 0.54,
+        "losses": 19,
+        "n": 20,
+        "ties": 0,
+        "wins": 1
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.0,
+        "losses": 1,
+        "n": 20,
+        "ties": 17,
+        "wins": 2
+       },
+       "mse": {
+        "change": -0.0,
+        "losses": 3,
+        "n": 20,
+        "ties": 12,
+        "wins": 5
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 3,
+        "n": 20,
+        "ties": 15,
+        "wins": 2
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": 0.54,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.15,
+        "losses": 12,
+        "n": 20,
+        "ties": 0,
+        "wins": 8
+       },
+       "quantile_loss": {
+        "change": 0.54,
+        "losses": 19,
+        "n": 20,
+        "ties": 0,
+        "wins": 1
+       }
+      }
+     }
+    },
+    "uci_beijing_pm25_H": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -38.77,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -48.09,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -46.44,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -39.04,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -48.21,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -46.66,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -39.04,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -48.21,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -46.66,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -38.77,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -48.09,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -46.44,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": 0.43,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.24,
+        "losses": 13,
+        "n": 20,
+        "ties": 0,
+        "wins": 7
+       },
+       "quantile_loss": {
+        "change": 0.41,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": 0.43,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.24,
+        "losses": 13,
+        "n": 20,
+        "ties": 0,
+        "wins": 7
+       },
+       "quantile_loss": {
+        "change": 0.41,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.0,
+        "losses": 1,
+        "n": 20,
+        "ties": 13,
+        "wins": 6
+       },
+       "mse": {
+        "change": -0.0,
+        "losses": 4,
+        "n": 20,
+        "ties": 9,
+        "wins": 7
+       },
+       "quantile_loss": {
+        "change": -0.0,
+        "losses": 4,
+        "n": 20,
+        "ties": 13,
+        "wins": 3
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": 0.43,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.24,
+        "losses": 13,
+        "n": 20,
+        "ties": 0,
+        "wins": 7
+       },
+       "quantile_loss": {
+        "change": 0.41,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       }
+      }
+     }
+    }
+   },
+   "by_model": {
+    "chronos2": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -40.17,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -52.2,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -48.69,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -40.14,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -51.95,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -48.77,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -39.97,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -51.61,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -48.72,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -40.13,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -52.16,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -48.69,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": -0.03,
+        "losses": 29,
+        "n": 40,
+        "ties": 0,
+        "wins": 11
+       },
+       "mse": {
+        "change": -0.51,
+        "losses": 22,
+        "n": 40,
+        "ties": 0,
+        "wins": 18
+       },
+       "quantile_loss": {
+        "change": 0.15,
+        "losses": 30,
+        "n": 40,
+        "ties": 0,
+        "wins": 10
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -0.32,
+        "losses": 29,
+        "n": 40,
+        "ties": 0,
+        "wins": 11
+       },
+       "mse": {
+        "change": -1.22,
+        "losses": 22,
+        "n": 40,
+        "ties": 0,
+        "wins": 18
+       },
+       "quantile_loss": {
+        "change": 0.05,
+        "losses": 31,
+        "n": 40,
+        "ties": 0,
+        "wins": 9
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.06,
+        "losses": 3,
+        "n": 40,
+        "ties": 24,
+        "wins": 13
+       },
+       "mse": {
+        "change": -0.09,
+        "losses": 9,
+        "n": 40,
+        "ties": 20,
+        "wins": 11
+       },
+       "quantile_loss": {
+        "change": -0.01,
+        "losses": 9,
+        "n": 40,
+        "ties": 23,
+        "wins": 8
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": -0.29,
+        "losses": 1,
+        "n": 40,
+        "ties": 30,
+        "wins": 9
+       },
+       "mse": {
+        "change": -0.71,
+        "losses": 0,
+        "n": 40,
+        "ties": 30,
+        "wins": 10
+       },
+       "quantile_loss": {
+        "change": -0.1,
+        "losses": 4,
+        "n": 40,
+        "ties": 30,
+        "wins": 6
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -0.26,
+        "losses": 29,
+        "n": 40,
+        "ties": 0,
+        "wins": 11
+       },
+       "mse": {
+        "change": -1.13,
+        "losses": 22,
+        "n": 40,
+        "ties": 0,
+        "wins": 18
+       },
+       "quantile_loss": {
+        "change": 0.06,
+        "losses": 31,
+        "n": 40,
+        "ties": 0,
+        "wins": 9
+       }
+      }
+     }
+    },
+    "timesfm25": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -23.05,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -32.28,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -30.98,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -22.81,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -31.85,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -30.8,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -22.58,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -31.42,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -30.68,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -23.0,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -32.22,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -30.96,
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": -0.31,
+        "losses": 28,
+        "n": 40,
+        "ties": 0,
+        "wins": 12
+       },
+       "mse": {
+        "change": -0.62,
+        "losses": 7,
+        "n": 40,
+        "ties": 0,
+        "wins": 33
+       },
+       "quantile_loss": {
+        "change": -0.26,
+        "losses": 29,
+        "n": 40,
+        "ties": 0,
+        "wins": 11
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -0.6,
+        "losses": 28,
+        "n": 40,
+        "ties": 0,
+        "wins": 12
+       },
+       "mse": {
+        "change": -1.25,
+        "losses": 7,
+        "n": 40,
+        "ties": 0,
+        "wins": 33
+       },
+       "quantile_loss": {
+        "change": -0.43,
+        "losses": 30,
+        "n": 40,
+        "ties": 0,
+        "wins": 10
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.06,
+        "losses": 3,
+        "n": 40,
+        "ties": 22,
+        "wins": 15
+       },
+       "mse": {
+        "change": -0.08,
+        "losses": 4,
+        "n": 40,
+        "ties": 17,
+        "wins": 19
+       },
+       "quantile_loss": {
+        "change": -0.03,
+        "losses": 6,
+        "n": 40,
+        "ties": 22,
+        "wins": 12
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": -0.28,
+        "losses": 0,
+        "n": 40,
+        "ties": 30,
+        "wins": 10
+       },
+       "mse": {
+        "change": -0.64,
+        "losses": 0,
+        "n": 40,
+        "ties": 30,
+        "wins": 10
+       },
+       "quantile_loss": {
+        "change": -0.17,
+        "losses": 1,
+        "n": 40,
+        "ties": 30,
+        "wins": 9
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -0.54,
+        "losses": 28,
+        "n": 40,
+        "ties": 0,
+        "wins": 12
+       },
+       "mse": {
+        "change": -1.18,
+        "losses": 7,
+        "n": 40,
+        "ties": 0,
+        "wins": 33
+       },
+       "quantile_loss": {
+        "change": -0.4,
+        "losses": 29,
+        "n": 40,
+        "ties": 0,
+        "wins": 11
+       }
+      }
+     }
+    }
+   },
+   "by_severity": {
+    "1": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -22.29,
+        "ci": [
+         -29.13,
+         -16.08
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -30.42,
+        "ci": [
+         -38.23,
+         -20.94
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -28.18,
+        "ci": [
+         -34.64,
+         -21.86
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -22.24,
+        "ci": [
+         -29.25,
+         -15.91
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -30.24,
+        "ci": [
+         -38.13,
+         -20.8
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -28.18,
+        "ci": [
+         -34.74,
+         -21.79
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -22.18,
+        "ci": [
+         -29.23,
+         -15.84
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -30.1,
+        "ci": [
+         -38.03,
+         -20.67
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -28.18,
+        "ci": [
+         -34.75,
+         -21.79
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -22.28,
+        "ci": [
+         -29.12,
+         -16.06
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -30.41,
+        "ci": [
+         -38.22,
+         -20.94
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -28.19,
+        "ci": [
+         -34.64,
+         -21.86
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": -0.06,
+        "ci": [
+         -0.55,
+         0.27
+        ],
+        "losses": 28,
+        "n": 40,
+        "ties": 0,
+        "wins": 12
+       },
+       "mse": {
+        "change": -0.27,
+        "ci": [
+         -0.92,
+         0.13
+        ],
+        "losses": 16,
+        "n": 40,
+        "ties": 0,
+        "wins": 24
+       },
+       "quantile_loss": {
+        "change": -0.0,
+        "ci": [
+         -0.41,
+         0.27
+        ],
+        "losses": 29,
+        "n": 40,
+        "ties": 0,
+        "wins": 11
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -0.14,
+        "ci": [
+         -0.79,
+         0.27
+        ],
+        "losses": 28,
+        "n": 40,
+        "ties": 0,
+        "wins": 12
+       },
+       "mse": {
+        "change": -0.46,
+        "ci": [
+         -1.51,
+         0.13
+        ],
+        "losses": 16,
+        "n": 40,
+        "ties": 0,
+        "wins": 24
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "ci": [
+         -0.41,
+         0.27
+        ],
+        "losses": 31,
+        "n": 40,
+        "ties": 0,
+        "wins": 9
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.01,
+        "ci": [
+         -0.05,
+         0.0
+        ],
+        "losses": 3,
+        "n": 40,
+        "ties": 24,
+        "wins": 13
+       },
+       "mse": {
+        "change": -0.02,
+        "ci": [
+         -0.08,
+         -0.0
+        ],
+        "losses": 6,
+        "n": 40,
+        "ties": 20,
+        "wins": 14
+       },
+       "quantile_loss": {
+        "change": 0.01,
+        "ci": [
+         -0.01,
+         0.04
+        ],
+        "losses": 8,
+        "n": 40,
+        "ties": 23,
+        "wins": 9
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": -0.08,
+        "ci": [
+         -0.25,
+         0.0
+        ],
+        "losses": 1,
+        "n": 40,
+        "ties": 30,
+        "wins": 9
+       },
+       "mse": {
+        "change": -0.2,
+        "ci": [
+         -0.6,
+         0.0
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 30,
+        "wins": 10
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "ci": [
+         -0.05,
+         0.07
+        ],
+        "losses": 4,
+        "n": 40,
+        "ties": 30,
+        "wins": 6
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -0.13,
+        "ci": [
+         -0.75,
+         0.27
+        ],
+        "losses": 28,
+        "n": 40,
+        "ties": 0,
+        "wins": 12
+       },
+       "mse": {
+        "change": -0.44,
+        "ci": [
+         -1.44,
+         0.13
+        ],
+        "losses": 16,
+        "n": 40,
+        "ties": 0,
+        "wins": 24
+       },
+       "quantile_loss": {
+        "change": -0.01,
+        "ci": [
+         -0.43,
+         0.27
+        ],
+        "losses": 30,
+        "n": 40,
+        "ties": 0,
+        "wins": 10
+       }
+      }
+     }
+    },
+    "3": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -40.75,
+        "ci": [
+         -48.46,
+         -31.28
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -53.48,
+        "ci": [
+         -65.42,
+         -38.23
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -50.69,
+        "ci": [
+         -56.76,
+         -43.02
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -40.58,
+        "ci": [
+         -47.86,
+         -31.44
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -53.07,
+        "ci": [
+         -64.62,
+         -38.13
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -50.64,
+        "ci": [
+         -56.57,
+         -43.14
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -40.29,
+        "ci": [
+         -47.41,
+         -31.38
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -52.53,
+        "ci": [
+         -63.52,
+         -38.13
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -50.5,
+        "ci": [
+         -56.4,
+         -43.11
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -40.69,
+        "ci": [
+         -48.33,
+         -31.27
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "mse": {
+        "change": -53.41,
+        "ci": [
+         -65.28,
+         -38.23
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -50.67,
+        "ci": [
+         -56.72,
+         -43.02
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 0,
+        "wins": 40
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": -0.29,
+        "ci": [
+         -1.89,
+         0.73
+        ],
+        "losses": 29,
+        "n": 40,
+        "ties": 0,
+        "wins": 11
+       },
+       "mse": {
+        "change": -0.87,
+        "ci": [
+         -2.74,
+         0.3
+        ],
+        "losses": 13,
+        "n": 40,
+        "ties": 0,
+        "wins": 27
+       },
+       "quantile_loss": {
+        "change": -0.1,
+        "ci": [
+         -1.43,
+         0.74
+        ],
+        "losses": 30,
+        "n": 40,
+        "ties": 0,
+        "wins": 10
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -0.78,
+        "ci": [
+         -3.33,
+         0.73
+        ],
+        "losses": 29,
+        "n": 40,
+        "ties": 0,
+        "wins": 11
+       },
+       "mse": {
+        "change": -2.0,
+        "ci": [
+         -6.06,
+         0.3
+        ],
+        "losses": 13,
+        "n": 40,
+        "ties": 0,
+        "wins": 27
+       },
+       "quantile_loss": {
+        "change": -0.38,
+        "ci": [
+         -2.26,
+         0.74
+        ],
+        "losses": 30,
+        "n": 40,
+        "ties": 0,
+        "wins": 10
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.1,
+        "ci": [
+         -0.32,
+         0.0
+        ],
+        "losses": 3,
+        "n": 40,
+        "ties": 22,
+        "wins": 15
+       },
+       "mse": {
+        "change": -0.15,
+        "ci": [
+         -0.44,
+         0.0
+        ],
+        "losses": 7,
+        "n": 40,
+        "ties": 17,
+        "wins": 16
+       },
+       "quantile_loss": {
+        "change": -0.04,
+        "ci": [
+         -0.13,
+         0.0
+        ],
+        "losses": 7,
+        "n": 40,
+        "ties": 22,
+        "wins": 11
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": -0.49,
+        "ci": [
+         -1.48,
+         0.0
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 30,
+        "wins": 10
+       },
+       "mse": {
+        "change": -1.14,
+        "ci": [
+         -3.4,
+         0.0
+        ],
+        "losses": 0,
+        "n": 40,
+        "ties": 30,
+        "wins": 10
+       },
+       "quantile_loss": {
+        "change": -0.28,
+        "ci": [
+         -0.85,
+         0.0
+        ],
+        "losses": 1,
+        "n": 40,
+        "ties": 30,
+        "wins": 9
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -0.67,
+        "ci": [
+         -3.03,
+         0.73
+        ],
+        "losses": 29,
+        "n": 40,
+        "ties": 0,
+        "wins": 11
+       },
+       "mse": {
+        "change": -1.86,
+        "ci": [
+         -5.64,
+         0.3
+        ],
+        "losses": 13,
+        "n": 40,
+        "ties": 0,
+        "wins": 27
+       },
+       "quantile_loss": {
+        "change": -0.34,
+        "ci": [
+         -2.14,
+         0.74
+        ],
+        "losses": 30,
+        "n": 40,
+        "ties": 0,
+        "wins": 10
+       }
+      }
+     }
+    }
+   },
+   "cells": 80,
+   "checks": {
+    "by_dataset_model": {
+     "uci_appliances_10T|chronos2": 0.0,
+     "uci_appliances_10T|timesfm25": 0.0,
+     "uci_beijing_no2_H|chronos2": 2.2186142624061582e-07,
+     "uci_beijing_no2_H|timesfm25": 3.377708998615342e-07,
+     "uci_beijing_pm10_H|chronos2": 5.019759926395977e-07,
+     "uci_beijing_pm10_H|timesfm25": 6.388260785962326e-07,
+     "uci_beijing_pm25_H|chronos2": 0.0,
+     "uci_beijing_pm25_H|timesfm25": 0.0
+    },
+    "cells_compared": 200,
+    "gate_equals_weight_times_threshold": true,
+    "gate_vectors_compared": 8,
+    "gate_vectors_equal_archive": 8,
+    "max_relative_difference": 6.388260785962326e-07,
+    "passed": true
+   },
+   "components": {
+    "uci_appliances_10T": {
+     "active": 24,
+     "active_weight_below_0.9": 8,
+     "active_weight_below_0.99": 15,
+     "active_weight_below_one": 16,
+     "channels": 27,
+     "closed": 3,
+     "closed_with_positive_weight": 2,
+     "improvements": [
+      0.07568833325514689,
+      0.1844428569926714,
+      0.9628822738000807,
+      0.9513713080033535,
+      0.9727557648576945,
+      0.958942874534446,
+      0.9413490697342152,
+      0.8746652942291793,
+      0.9788035111257664,
+      0.9255030301052648,
+      0.9388958519825217,
+      0.15247002077992708,
+      0.975564509501803,
+      0.9040090753961435,
+      0.9631109808477669,
+      0.8933117171269421,
+      0.944474754880109,
+      0.8305147186658663,
+      0.9695165826138956,
+      0.8201920655545616,
+      0.9836478005125018,
+      0.1640101694193762,
+      0.977367500387419,
+      0.03004696364024279,
+      0.02436964487994345,
+      0.9610946856116345,
+      0.0
+     ],
+     "min_active_weight": 0.45735902071107254,
+     "weights": [
+      0.5485693926855295,
+      0.5456883999878764,
+      0.9734604846111444,
+      0.9875514706157787,
+      1.0,
+      0.9955385556694057,
+      0.9373908312480378,
+      1.0,
+      0.946337624166097,
+      0.9327449642297582,
+      1.0,
+      0.6515289438980414,
+      1.0,
+      0.7988576941740831,
+      1.0,
+      0.8698347038871088,
+      0.8474007504334626,
+      0.92613124530102,
+      1.0,
+      1.0,
+      1.0,
+      0.45735902071107254,
+      0.8429667478394236,
+      0.19750001971316683,
+      0.39670303742499796,
+      0.9680484160529373,
+      0.0
+     ]
+    },
+    "uci_beijing_no2_H": {
+     "active": 12,
+     "active_weight_below_0.9": 1,
+     "active_weight_below_0.99": 5,
+     "active_weight_below_one": 5,
+     "channels": 12,
+     "closed": 0,
+     "closed_with_positive_weight": 0,
+     "improvements": [
+      0.8548941732361918,
+      0.732352454304111,
+      0.7222790420760536,
+      0.9082993349110725,
+      0.9159690628552553,
+      0.7992216391497822,
+      0.683064914927037,
+      0.853602173182649,
+      0.6914073927516662,
+      0.8360567964720321,
+      0.8853224794242806,
+      0.9262341437501925
+     ],
+     "min_active_weight": 0.83135603542833,
+     "weights": [
+      1.0,
+      0.9626575437451488,
+      1.0,
+      1.0,
+      0.9719824446122917,
+      0.9461245211732764,
+      0.9332889481548478,
+      0.83135603542833,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "uci_beijing_pm10_H": {
+     "active": 12,
+     "active_weight_below_0.9": 2,
+     "active_weight_below_0.99": 5,
+     "active_weight_below_one": 5,
+     "channels": 12,
+     "closed": 0,
+     "closed_with_positive_weight": 0,
+     "improvements": [
+      0.9116729872133619,
+      0.8584378478622179,
+      0.8019420473354044,
+      0.9391703416830828,
+      0.9157154232505393,
+      0.8257980595850125,
+      0.7986924289263586,
+      0.9427377519530978,
+      0.8433659414589455,
+      0.9143066691469814,
+      0.8875936049147635,
+      0.9367056396018364
+     ],
+     "min_active_weight": 0.8719254976085751,
+     "weights": [
+      0.8719254976085751,
+      1.0,
+      0.8839876640586949,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9745101610741105,
+      1.0,
+      0.9049818818980545,
+      0.9086495142338811
+     ]
+    },
+    "uci_beijing_pm25_H": {
+     "active": 12,
+     "active_weight_below_0.9": 1,
+     "active_weight_below_0.99": 6,
+     "active_weight_below_one": 7,
+     "channels": 12,
+     "closed": 0,
+     "closed_with_positive_weight": 0,
+     "improvements": [
+      0.9582265527393129,
+      0.9018609259650885,
+      0.8766197331791244,
+      0.9673287109341793,
+      0.9551303166060402,
+      0.8960992934421625,
+      0.8760619249930103,
+      0.9648790871448999,
+      0.8773526706814202,
+      0.9582536978405692,
+      0.9364844141487203,
+      0.9597653647182024
+     ],
+     "min_active_weight": 0.8919824557451671,
+     "weights": [
+      0.973573608166582,
+      1.0,
+      0.8919824557451671,
+      1.0,
+      1.0,
+      1.0,
+      0.9820342613820994,
+      0.9924569540583948,
+      0.9899808245091213,
+      0.9707004195466383,
+      0.9251720227407435,
+      1.0
+     ]
+    }
+   },
+   "datasets": [
+    "uci_appliances_10T",
+    "uci_beijing_pm25_H",
+    "uci_beijing_pm10_H",
+    "uci_beijing_no2_H"
+   ],
+   "pooled": {
+    "against_topology": {
+     "G": {
+      "mae": {
+       "change": -32.14,
+       "ci": [
+        -38.7,
+        -24.45
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 0,
+       "wins": 80
+      },
+      "mse": {
+       "change": -43.11,
+       "ci": [
+        -53.12,
+        -30.55
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 0,
+       "wins": 80
+      },
+      "quantile_loss": {
+       "change": -40.49,
+       "ci": [
+        -46.44,
+        -33.36
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 0,
+       "wins": 80
+      }
+     },
+     "T": {
+      "mae": {
+       "change": -32.03,
+       "ci": [
+        -38.59,
+        -24.51
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 0,
+       "wins": 80
+      },
+      "mse": {
+       "change": -42.78,
+       "ci": [
+        -52.45,
+        -30.46
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 0,
+       "wins": 80
+      },
+      "quantile_loss": {
+       "change": -40.46,
+       "ci": [
+        -46.45,
+        -33.4
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 0,
+       "wins": 80
+      }
+     },
+     "U": {
+      "mae": {
+       "change": -31.83,
+       "ci": [
+        -38.41,
+        -24.41
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 0,
+       "wins": 80
+      },
+      "mse": {
+       "change": -42.39,
+       "ci": [
+        -51.65,
+        -30.4
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 0,
+       "wins": 80
+      },
+      "quantile_loss": {
+       "change": -40.38,
+       "ci": [
+        -46.36,
+        -33.35
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 0,
+       "wins": 80
+      }
+     },
+     "W": {
+      "mae": {
+       "change": -32.1,
+       "ci": [
+        -38.67,
+        -24.44
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 0,
+       "wins": 80
+      },
+      "mse": {
+       "change": -43.06,
+       "ci": [
+        -53.03,
+        -30.55
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 0,
+       "wins": 80
+      },
+      "quantile_loss": {
+       "change": -40.48,
+       "ci": [
+        -46.44,
+        -33.36
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 0,
+       "wins": 80
+      }
+     }
+    },
+    "contrasts": {
+     "G-T": {
+      "mae": {
+       "change": -0.17,
+       "ci": [
+        -1.23,
+        0.5
+       ],
+       "losses": 57,
+       "n": 80,
+       "ties": 0,
+       "wins": 23
+      },
+      "mse": {
+       "change": -0.57,
+       "ci": [
+        -1.85,
+        0.21
+       ],
+       "losses": 29,
+       "n": 80,
+       "ties": 0,
+       "wins": 51
+      },
+      "quantile_loss": {
+       "change": -0.05,
+       "ci": [
+        -0.9,
+        0.51
+       ],
+       "losses": 59,
+       "n": 80,
+       "ties": 0,
+       "wins": 21
+      }
+     },
+     "G-U": {
+      "mae": {
+       "change": -0.46,
+       "ci": [
+        -2.09,
+        0.5
+       ],
+       "losses": 57,
+       "n": 80,
+       "ties": 0,
+       "wins": 23
+      },
+      "mse": {
+       "change": -1.24,
+       "ci": [
+        -3.84,
+        0.21
+       ],
+       "losses": 29,
+       "n": 80,
+       "ties": 0,
+       "wins": 51
+      },
+      "quantile_loss": {
+       "change": -0.19,
+       "ci": [
+        -1.31,
+        0.51
+       ],
+       "losses": 61,
+       "n": 80,
+       "ties": 0,
+       "wins": 19
+      }
+     },
+     "G-W": {
+      "mae": {
+       "change": -0.06,
+       "ci": [
+        -0.18,
+        -0.0
+       ],
+       "losses": 6,
+       "n": 80,
+       "ties": 46,
+       "wins": 28
+      },
+      "mse": {
+       "change": -0.08,
+       "ci": [
+        -0.26,
+        -0.0
+       ],
+       "losses": 13,
+       "n": 80,
+       "ties": 37,
+       "wins": 30
+      },
+      "quantile_loss": {
+       "change": -0.02,
+       "ci": [
+        -0.06,
+        0.0
+       ],
+       "losses": 15,
+       "n": 80,
+       "ties": 45,
+       "wins": 20
+      }
+     },
+     "T-U": {
+      "mae": {
+       "change": -0.29,
+       "ci": [
+        -0.87,
+        0.0
+       ],
+       "losses": 1,
+       "n": 80,
+       "ties": 60,
+       "wins": 19
+      },
+      "mse": {
+       "change": -0.67,
+       "ci": [
+        -2.03,
+        0.0
+       ],
+       "losses": 0,
+       "n": 80,
+       "ties": 60,
+       "wins": 20
+      },
+      "quantile_loss": {
+       "change": -0.14,
+       "ci": [
+        -0.42,
+        0.0
+       ],
+       "losses": 5,
+       "n": 80,
+       "ties": 60,
+       "wins": 15
+      }
+     },
+     "W-U": {
+      "mae": {
+       "change": -0.4,
+       "ci": [
+        -1.91,
+        0.5
+       ],
+       "losses": 57,
+       "n": 80,
+       "ties": 0,
+       "wins": 23
+      },
+      "mse": {
+       "change": -1.15,
+       "ci": [
+        -3.59,
+        0.21
+       ],
+       "losses": 29,
+       "n": 80,
+       "ties": 0,
+       "wins": 51
+      },
+      "quantile_loss": {
+       "change": -0.17,
+       "ci": [
+        -1.26,
+        0.51
+       ],
+       "losses": 60,
+       "n": 80,
+       "ties": 0,
+       "wins": 20
+      }
+     }
+    }
+   },
+   "reconstruction": {
+    "active": {
+     "G": {
+      "better_than_fallback": 58,
+      "channels": 60,
+      "geometric_mean_ratio": 0.10837365738056269,
+      "worse_than_fallback": 2
+     },
+     "T": {
+      "better_than_fallback": 58,
+      "channels": 60,
+      "geometric_mean_ratio": 0.11167318036569451,
+      "worse_than_fallback": 2
+     },
+     "U": {
+      "better_than_fallback": 58,
+      "channels": 60,
+      "geometric_mean_ratio": 0.11167318036569451,
+      "worse_than_fallback": 2
+     },
+     "W": {
+      "better_than_fallback": 58,
+      "channels": 60,
+      "geometric_mean_ratio": 0.10837365604598782,
+      "worse_than_fallback": 2
+     }
+    },
+    "active_weight_below_one": {
+     "G": {
+      "better_than_fallback": 31,
+      "channels": 33,
+      "geometric_mean_ratio": 0.12430395815917229,
+      "worse_than_fallback": 2
+     },
+     "T": {
+      "better_than_fallback": 31,
+      "channels": 33,
+      "geometric_mean_ratio": 0.13127047511370077,
+      "worse_than_fallback": 2
+     },
+     "U": {
+      "better_than_fallback": 31,
+      "channels": 33,
+      "geometric_mean_ratio": 0.13127047511370077,
+      "worse_than_fallback": 2
+     },
+     "W": {
+      "better_than_fallback": 31,
+      "channels": 33,
+      "geometric_mean_ratio": 0.12430395537599118,
+      "worse_than_fallback": 2
+     }
+    },
+    "active_weight_one": {
+     "G": {
+      "better_than_fallback": 27,
+      "channels": 27,
+      "geometric_mean_ratio": 0.09164877700329141,
+      "worse_than_fallback": 0
+     },
+     "T": {
+      "better_than_fallback": 27,
+      "channels": 27,
+      "geometric_mean_ratio": 0.09164877700329141,
+      "worse_than_fallback": 0
+     },
+     "U": {
+      "better_than_fallback": 27,
+      "channels": 27,
+      "geometric_mean_ratio": 0.09164877700329141,
+      "worse_than_fallback": 0
+     },
+     "W": {
+      "better_than_fallback": 27,
+      "channels": 27,
+      "geometric_mean_ratio": 0.09164877700329141,
+      "worse_than_fallback": 0
+     }
+    },
+    "all": {
+     "G": {
+      "better_than_fallback": 58,
+      "channels": 63,
+      "geometric_mean_ratio": 0.12047023096817908,
+      "worse_than_fallback": 2
+     },
+     "T": {
+      "better_than_fallback": 58,
+      "channels": 63,
+      "geometric_mean_ratio": 0.12396088041101096,
+      "worse_than_fallback": 2
+     },
+     "U": {
+      "better_than_fallback": 58,
+      "channels": 63,
+      "geometric_mean_ratio": 0.12514962761543824,
+      "worse_than_fallback": 5
+     },
+     "W": {
+      "better_than_fallback": 59,
+      "channels": 63,
+      "geometric_mean_ratio": 0.12046341850871342,
+      "worse_than_fallback": 3
+     }
+    },
+    "closed": {
+     "G": {
+      "better_than_fallback": 0,
+      "channels": 3,
+      "geometric_mean_ratio": 1.0,
+      "worse_than_fallback": 0
+     },
+     "T": {
+      "better_than_fallback": 0,
+      "channels": 3,
+      "geometric_mean_ratio": 1.0,
+      "worse_than_fallback": 0
+     },
+     "U": {
+      "better_than_fallback": 0,
+      "channels": 3,
+      "geometric_mean_ratio": 1.2219209247499248,
+      "worse_than_fallback": 3
+     },
+     "W": {
+      "better_than_fallback": 1,
+      "channels": 3,
+      "geometric_mean_ratio": 0.9988133903186174,
+      "worse_than_fallback": 1
+     }
+    },
+    "per_channel": {
+     "uci_appliances_10T|0|G": 0.905848908288791,
+     "uci_appliances_10T|0|T": 0.8841448210090387,
+     "uci_appliances_10T|0|U": 0.8841448210090387,
+     "uci_appliances_10T|0|W": 0.9058489184802784,
+     "uci_appliances_10T|10|G": 0.06806092430229659,
+     "uci_appliances_10T|10|T": 0.06806092430229659,
+     "uci_appliances_10T|10|U": 0.06806092430229659,
+     "uci_appliances_10T|10|W": 0.06806092430229659,
+     "uci_appliances_10T|11|G": 0.8784201014710534,
+     "uci_appliances_10T|11|T": 0.9383382481146626,
+     "uci_appliances_10T|11|U": 0.9383382481146626,
+     "uci_appliances_10T|11|W": 0.8784201440767158,
+     "uci_appliances_10T|12|G": 0.04451340309578024,
+     "uci_appliances_10T|12|T": 0.04451340309578024,
+     "uci_appliances_10T|12|U": 0.04451340309578024,
+     "uci_appliances_10T|12|W": 0.04451340309578024,
+     "uci_appliances_10T|13|G": 0.11460515395570767,
+     "uci_appliances_10T|13|T": 0.09453790281386361,
+     "uci_appliances_10T|13|U": 0.09453790281386361,
+     "uci_appliances_10T|13|W": 0.11460512327858935,
+     "uci_appliances_10T|14|G": 0.07774718079075411,
+     "uci_appliances_10T|14|T": 0.07774718079075411,
+     "uci_appliances_10T|14|U": 0.07774718079075411,
+     "uci_appliances_10T|14|W": 0.07774718079075411,
+     "uci_appliances_10T|15|G": 0.08574826360839033,
+     "uci_appliances_10T|15|T": 0.09509365514043142,
+     "uci_appliances_10T|15|U": 0.09509365514043142,
+     "uci_appliances_10T|15|W": 0.0857482477905764,
+     "uci_appliances_10T|16|G": 0.08056586288691628,
+     "uci_appliances_10T|16|T": 0.1392242674044071,
+     "uci_appliances_10T|16|U": 0.1392242674044071,
+     "uci_appliances_10T|16|W": 0.08056587203961153,
+     "uci_appliances_10T|17|G": 0.23810217009379503,
+     "uci_appliances_10T|17|T": 0.22024851567849074,
+     "uci_appliances_10T|17|U": 0.22024851567849074,
+     "uci_appliances_10T|17|W": 0.238102262354417,
+     "uci_appliances_10T|18|G": 0.06325171321976718,
+     "uci_appliances_10T|18|T": 0.06325171321976718,
+     "uci_appliances_10T|18|U": 0.06325171321976718,
+     "uci_appliances_10T|18|W": 0.06325171321976718,
+     "uci_appliances_10T|19|G": 0.13244664326558417,
+     "uci_appliances_10T|19|T": 0.13244664326558417,
+     "uci_appliances_10T|19|U": 0.13244664326558417,
+     "uci_appliances_10T|19|W": 0.13244664326558417,
+     "uci_appliances_10T|1|G": 1.016899851396245,
+     "uci_appliances_10T|1|T": 1.1155405503875213,
+     "uci_appliances_10T|1|U": 1.1155405503875213,
+     "uci_appliances_10T|1|W": 1.0168999174928446,
+     "uci_appliances_10T|20|G": 0.03488164968890128,
+     "uci_appliances_10T|20|T": 0.03488164968890128,
+     "uci_appliances_10T|20|U": 0.03488164968890128,
+     "uci_appliances_10T|20|W": 0.03488164968890128,
+     "uci_appliances_10T|21|G": 1.5111044496502297,
+     "uci_appliances_10T|21|T": 4.507505136466446,
+     "uci_appliances_10T|21|U": 4.507505136466446,
+     "uci_appliances_10T|21|W": 1.511105298645681,
+     "uci_appliances_10T|22|G": 0.23728143862834927,
+     "uci_appliances_10T|22|T": 0.23859437840203868,
+     "uci_appliances_10T|22|U": 0.23859437840203868,
+     "uci_appliances_10T|22|W": 0.23728141976554223,
+     "uci_appliances_10T|23|G": 1.0,
+     "uci_appliances_10T|23|T": 1.0,
+     "uci_appliances_10T|23|U": 1.7326376414676468,
+     "uci_appliances_10T|23|W": 1.009099979646884,
+     "uci_appliances_10T|24|G": 1.0,
+     "uci_appliances_10T|24|T": 1.0,
+     "uci_appliances_10T|24|U": 1.052717245518208,
+     "uci_appliances_10T|24|W": 0.9874585407893383,
+     "uci_appliances_10T|25|G": 0.02768801659206216,
+     "uci_appliances_10T|25|T": 0.02704147293341766,
+     "uci_appliances_10T|25|U": 0.02704147293341766,
+     "uci_appliances_10T|25|W": 0.02768801323452714,
+     "uci_appliances_10T|26|G": 1.0,
+     "uci_appliances_10T|26|T": 1.0,
+     "uci_appliances_10T|26|U": 1.0002529088719614,
+     "uci_appliances_10T|26|W": 1.0,
+     "uci_appliances_10T|2|G": 0.03378570107882974,
+     "uci_appliances_10T|2|T": 0.033969723700315015,
+     "uci_appliances_10T|2|U": 0.033969723700315015,
+     "uci_appliances_10T|2|W": 0.033785703074433245,
+     "uci_appliances_10T|3|G": 0.06740652310885713,
+     "uci_appliances_10T|3|T": 0.06446252486524623,
+     "uci_appliances_10T|3|U": 0.06446252486524623,
+     "uci_appliances_10T|3|W": 0.06740647904434412,
+     "uci_appliances_10T|4|G": 0.06707042914933502,
+     "uci_appliances_10T|4|T": 0.06707042914933502,
+     "uci_appliances_10T|4|U": 0.06707042914933502,
+     "uci_appliances_10T|4|W": 0.06707042914933502,
+     "uci_appliances_10T|5|G": 0.09280191502394228,
+     "uci_appliances_10T|5|T": 0.09284072071098821,
+     "uci_appliances_10T|5|U": 0.09284072071098821,
+     "uci_appliances_10T|5|W": 0.09280191899960298,
+     "uci_appliances_10T|6|G": 0.03477497567261763,
+     "uci_appliances_10T|6|T": 0.033267056502075176,
+     "uci_appliances_10T|6|U": 0.033267056502075176,
+     "uci_appliances_10T|6|W": 0.03477498021744866,
+     "uci_appliances_10T|7|G": 0.11437494899358418,
+     "uci_appliances_10T|7|T": 0.11437494899358418,
+     "uci_appliances_10T|7|U": 0.11437494899358418,
+     "uci_appliances_10T|7|W": 0.11437494899358418,
+     "uci_appliances_10T|8|G": 0.031743795762827785,
+     "uci_appliances_10T|8|T": 0.02673722958035979,
+     "uci_appliances_10T|8|U": 0.02673722958035979,
+     "uci_appliances_10T|8|W": 0.03174377907887563,
+     "uci_appliances_10T|9|G": 0.057465294642251225,
+     "uci_appliances_10T|9|T": 0.051214492486856236,
+     "uci_appliances_10T|9|U": 0.051214492486856236,
+     "uci_appliances_10T|9|W": 0.057465284855914206,
+     "uci_beijing_no2_H|0|G": 0.10594185020372697,
+     "uci_beijing_no2_H|0|T": 0.10594185020372697,
+     "uci_beijing_no2_H|0|U": 0.10594185020372697,
+     "uci_beijing_no2_H|0|W": 0.10594185020372697,
+     "uci_beijing_no2_H|10|G": 0.1150470644415746,
+     "uci_beijing_no2_H|10|T": 0.1150470644415746,
+     "uci_beijing_no2_H|10|U": 0.1150470644415746,
+     "uci_beijing_no2_H|10|W": 0.1150470644415746,
+     "uci_beijing_no2_H|11|G": 0.09670754384870082,
+     "uci_beijing_no2_H|11|T": 0.09670754384870082,
+     "uci_beijing_no2_H|11|U": 0.09670754384870082,
+     "uci_beijing_no2_H|11|W": 0.09670754384870082,
+     "uci_beijing_no2_H|1|G": 0.2689556845779452,
+     "uci_beijing_no2_H|1|T": 0.26807195750817076,
+     "uci_beijing_no2_H|1|U": 0.26807195750817076,
+     "uci_beijing_no2_H|1|W": 0.2689556845779452,
+     "uci_beijing_no2_H|2|G": 0.2850294794961625,
+     "uci_beijing_no2_H|2|T": 0.2850294794961625,
+     "uci_beijing_no2_H|2|U": 0.2850294794961625,
+     "uci_beijing_no2_H|2|W": 0.2850294794961625,
+     "uci_beijing_no2_H|3|G": 0.09326363714850709,
+     "uci_beijing_no2_H|3|T": 0.09326363714850709,
+     "uci_beijing_no2_H|3|U": 0.09326363714850709,
+     "uci_beijing_no2_H|3|W": 0.09326363714850709,
+     "uci_beijing_no2_H|4|G": 0.09570330007822771,
+     "uci_beijing_no2_H|4|T": 0.09820877686408196,
+     "uci_beijing_no2_H|4|U": 0.09820877686408196,
+     "uci_beijing_no2_H|4|W": 0.09570329855511851,
+     "uci_beijing_no2_H|5|G": 0.13850215943928126,
+     "uci_beijing_no2_H|5|T": 0.13468995637856274,
+     "uci_beijing_no2_H|5|U": 0.13468995637856274,
+     "uci_beijing_no2_H|5|W": 0.13850215943928126,
+     "uci_beijing_no2_H|6|G": 0.38035296741462105,
+     "uci_beijing_no2_H|6|T": 0.3905965790795132,
+     "uci_beijing_no2_H|6|U": 0.3905965790795132,
+     "uci_beijing_no2_H|6|W": 0.3803529571673954,
+     "uci_beijing_no2_H|7|G": 0.15650076297380808,
+     "uci_beijing_no2_H|7|T": 0.18807436544414421,
+     "uci_beijing_no2_H|7|U": 0.18807436544414421,
+     "uci_beijing_no2_H|7|W": 0.15650076297380808,
+     "uci_beijing_no2_H|8|G": 0.27114308262055253,
+     "uci_beijing_no2_H|8|T": 0.27114308262055253,
+     "uci_beijing_no2_H|8|U": 0.27114308262055253,
+     "uci_beijing_no2_H|8|W": 0.27114308262055253,
+     "uci_beijing_no2_H|9|G": 0.14277476773362835,
+     "uci_beijing_no2_H|9|T": 0.14277476773362835,
+     "uci_beijing_no2_H|9|U": 0.14277476773362835,
+     "uci_beijing_no2_H|9|W": 0.14277476773362835,
+     "uci_beijing_pm10_H|0|G": 0.06469607060045773,
+     "uci_beijing_pm10_H|0|T": 0.07238828146237065,
+     "uci_beijing_pm10_H|0|U": 0.07238828146237065,
+     "uci_beijing_pm10_H|0|W": 0.06469607762351447,
+     "uci_beijing_pm10_H|10|G": 0.062084456717377466,
+     "uci_beijing_pm10_H|10|T": 0.06892029614383885,
+     "uci_beijing_pm10_H|10|U": 0.06892029614383885,
+     "uci_beijing_pm10_H|10|W": 0.06208445458254104,
+     "uci_beijing_pm10_H|11|G": 0.05690423012608733,
+     "uci_beijing_pm10_H|11|T": 0.051844808992143665,
+     "uci_beijing_pm10_H|11|U": 0.051844808992143665,
+     "uci_beijing_pm10_H|11|W": 0.05690422201428141,
+     "uci_beijing_pm10_H|1|G": 0.1784343242353423,
+     "uci_beijing_pm10_H|1|T": 0.1784343242353423,
+     "uci_beijing_pm10_H|1|U": 0.1784343242353423,
+     "uci_beijing_pm10_H|1|W": 0.1784343242353423,
+     "uci_beijing_pm10_H|2|G": 0.2930805627304395,
+     "uci_beijing_pm10_H|2|T": 0.3374033743618948,
+     "uci_beijing_pm10_H|2|U": 0.3374033743618948,
+     "uci_beijing_pm10_H|2|W": 0.2930805627304395,
+     "uci_beijing_pm10_H|3|G": 0.0759445687099303,
+     "uci_beijing_pm10_H|3|T": 0.0759445687099303,
+     "uci_beijing_pm10_H|3|U": 0.0759445687099303,
+     "uci_beijing_pm10_H|3|W": 0.0759445687099303,
+     "uci_beijing_pm10_H|4|G": 0.059990150953306676,
+     "uci_beijing_pm10_H|4|T": 0.059990150953306676,
+     "uci_beijing_pm10_H|4|U": 0.059990150953306676,
+     "uci_beijing_pm10_H|4|W": 0.059990150953306676,
+     "uci_beijing_pm10_H|5|G": 0.11481406068733686,
+     "uci_beijing_pm10_H|5|T": 0.11481406068733686,
+     "uci_beijing_pm10_H|5|U": 0.11481406068733686,
+     "uci_beijing_pm10_H|5|W": 0.11481406068733686,
+     "uci_beijing_pm10_H|6|G": 0.21847793707848914,
+     "uci_beijing_pm10_H|6|T": 0.21847793707848914,
+     "uci_beijing_pm10_H|6|U": 0.21847793707848914,
+     "uci_beijing_pm10_H|6|W": 0.21847793707848914,
+     "uci_beijing_pm10_H|7|G": 0.06453340812952363,
+     "uci_beijing_pm10_H|7|T": 0.06453340812952363,
+     "uci_beijing_pm10_H|7|U": 0.06453340812952363,
+     "uci_beijing_pm10_H|7|W": 0.06453340812952363,
+     "uci_beijing_pm10_H|8|G": 0.14886427543899577,
+     "uci_beijing_pm10_H|8|T": 0.14482079567620673,
+     "uci_beijing_pm10_H|8|U": 0.14482079567620673,
+     "uci_beijing_pm10_H|8|W": 0.14886427543899577,
+     "uci_beijing_pm10_H|9|G": 0.0826135629581796,
+     "uci_beijing_pm10_H|9|T": 0.0826135629581796,
+     "uci_beijing_pm10_H|9|U": 0.0826135629581796,
+     "uci_beijing_pm10_H|9|W": 0.0826135629581796,
+     "uci_beijing_pm25_H|0|G": 0.04227943744217064,
+     "uci_beijing_pm25_H|0|T": 0.04079541624756233,
+     "uci_beijing_pm25_H|0|U": 0.04079541624756233,
+     "uci_beijing_pm25_H|0|W": 0.04227944711283416,
+     "uci_beijing_pm25_H|10|G": 0.0438772796061526,
+     "uci_beijing_pm25_H|10|T": 0.04470071640586047,
+     "uci_beijing_pm25_H|10|U": 0.04470071640586047,
+     "uci_beijing_pm25_H|10|W": 0.04387727550893021,
+     "uci_beijing_pm25_H|11|G": 0.04897645622771805,
+     "uci_beijing_pm25_H|11|T": 0.04897645622771805,
+     "uci_beijing_pm25_H|11|U": 0.04897645622771805,
+     "uci_beijing_pm25_H|11|W": 0.04897645622771805,
+     "uci_beijing_pm25_H|1|G": 0.129611610514812,
+     "uci_beijing_pm25_H|1|T": 0.129611610514812,
+     "uci_beijing_pm25_H|1|U": 0.129611610514812,
+     "uci_beijing_pm25_H|1|W": 0.129611610514812,
+     "uci_beijing_pm25_H|2|G": 0.20858737198520388,
+     "uci_beijing_pm25_H|2|T": 0.23868197177139366,
+     "uci_beijing_pm25_H|2|U": 0.23868197177139366,
+     "uci_beijing_pm25_H|2|W": 0.2085873632756662,
+     "uci_beijing_pm25_H|3|G": 0.054680527091213016,
+     "uci_beijing_pm25_H|3|T": 0.054680527091213016,
+     "uci_beijing_pm25_H|3|U": 0.054680527091213016,
+     "uci_beijing_pm25_H|3|W": 0.054680527091213016,
+     "uci_beijing_pm25_H|4|G": 0.04463062277311699,
+     "uci_beijing_pm25_H|4|T": 0.04463062277311699,
+     "uci_beijing_pm25_H|4|U": 0.04463062277311699,
+     "uci_beijing_pm25_H|4|W": 0.04463062277311699,
+     "uci_beijing_pm25_H|5|G": 0.08800928173961847,
+     "uci_beijing_pm25_H|5|T": 0.08800928173961847,
+     "uci_beijing_pm25_H|5|U": 0.08800928173961847,
+     "uci_beijing_pm25_H|5|W": 0.08800928173961847,
+     "uci_beijing_pm25_H|6|G": 0.2277756826108073,
+     "uci_beijing_pm25_H|6|T": 0.23320235989555801,
+     "uci_beijing_pm25_H|6|U": 0.23320235989555801,
+     "uci_beijing_pm25_H|6|W": 0.2277756654241288,
+     "uci_beijing_pm25_H|7|G": 0.04601037541750793,
+     "uci_beijing_pm25_H|7|T": 0.04586875077889178,
+     "uci_beijing_pm25_H|7|U": 0.04586875077889178,
+     "uci_beijing_pm25_H|7|W": 0.046010373897560485,
+     "uci_beijing_pm25_H|8|G": 0.13667442606710717,
+     "uci_beijing_pm25_H|8|T": 0.1353531283670487,
+     "uci_beijing_pm25_H|8|U": 0.1353531283670487,
+     "uci_beijing_pm25_H|8|W": 0.1366744195971622,
+     "uci_beijing_pm25_H|9|G": 0.05510521128237962,
+     "uci_beijing_pm25_H|9|T": 0.05565592476429308,
+     "uci_beijing_pm25_H|9|U": 0.05565592476429308,
+     "uci_beijing_pm25_H|9|W": 0.055105212209047585
+    }
+   }
+  },
+  "primary": {
+   "by_dataset": {
+    "bitbrains_fast_5T": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -29.02,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -12.33,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -42.97,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -29.02,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -12.33,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -42.97,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -29.02,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -12.33,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -42.97,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -29.02,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -12.33,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -42.97,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      }
+     }
+    },
+    "bitbrains_rnd_5T": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -45.33,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -13.83,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -54.67,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -45.33,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -13.83,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -54.67,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -45.33,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -13.83,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -54.67,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -45.33,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -13.83,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -54.67,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      }
+     }
+    },
+    "bizitobs_application": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -45.48,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -64.13,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -54.05,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -43.81,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -63.88,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -52.94,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -43.81,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -63.88,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -52.94,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -45.48,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -64.13,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -54.05,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": -2.96,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -0.69,
+        "losses": 10,
+        "n": 20,
+        "ties": 0,
+        "wins": 10
+       },
+       "quantile_loss": {
+        "change": -2.35,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -2.96,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -0.69,
+        "losses": 10,
+        "n": 20,
+        "ties": 0,
+        "wins": 10
+       },
+       "quantile_loss": {
+        "change": -2.35,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -2.96,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -0.69,
+        "losses": 10,
+        "n": 20,
+        "ties": 0,
+        "wins": 10
+       },
+       "quantile_loss": {
+        "change": -2.35,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     }
+    },
+    "bizitobs_l2c_5T": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -36.06,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -60.47,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -44.62,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -35.46,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -59.94,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -44.18,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -35.46,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -59.94,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -44.18,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -36.06,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -60.47,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -44.62,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": -0.94,
+        "losses": 3,
+        "n": 20,
+        "ties": 0,
+        "wins": 17
+       },
+       "mse": {
+        "change": -1.34,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "quantile_loss": {
+        "change": -0.78,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -0.94,
+        "losses": 3,
+        "n": 20,
+        "ties": 0,
+        "wins": 17
+       },
+       "mse": {
+        "change": -1.34,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "quantile_loss": {
+        "change": -0.78,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.0,
+        "losses": 1,
+        "n": 20,
+        "ties": 16,
+        "wins": 3
+       },
+       "mse": {
+        "change": -0.0,
+        "losses": 2,
+        "n": 20,
+        "ties": 14,
+        "wins": 4
+       },
+       "quantile_loss": {
+        "change": -0.0,
+        "losses": 1,
+        "n": 20,
+        "ties": 14,
+        "wins": 5
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -0.94,
+        "losses": 3,
+        "n": 20,
+        "ties": 0,
+        "wins": 17
+       },
+       "mse": {
+        "change": -1.34,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "quantile_loss": {
+        "change": -0.78,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       }
+      }
+     }
+    },
+    "bizitobs_service": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -4.21,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -5.13,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -8.36,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -4.21,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -5.13,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -8.36,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -4.21,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -5.13,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -8.36,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -4.21,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -5.13,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -8.36,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 20,
+        "wins": 0
+       }
+      }
+     }
+    },
+    "ett1_15T": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -19.82,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -36.26,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -27.86,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -20.61,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -37.19,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -28.72,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -15.78,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -29.39,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -24.21,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -19.82,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -36.26,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -27.86,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": 0.99,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       },
+       "mse": {
+        "change": 1.47,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       },
+       "quantile_loss": {
+        "change": 1.2,
+        "losses": 20,
+        "n": 20,
+        "ties": 0,
+        "wins": 0
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -4.81,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "mse": {
+        "change": -9.73,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "quantile_loss": {
+        "change": -4.81,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 19,
+        "wins": 1
+       },
+       "mse": {
+        "change": 0.0,
+        "losses": 4,
+        "n": 20,
+        "ties": 15,
+        "wins": 1
+       },
+       "quantile_loss": {
+        "change": -0.0,
+        "losses": 0,
+        "n": 20,
+        "ties": 19,
+        "wins": 1
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": -5.74,
+        "losses": 0,
+        "n": 20,
+        "ties": 2,
+        "wins": 18
+       },
+       "mse": {
+        "change": -11.05,
+        "losses": 0,
+        "n": 20,
+        "ties": 2,
+        "wins": 18
+       },
+       "quantile_loss": {
+        "change": -5.94,
+        "losses": 0,
+        "n": 20,
+        "ties": 2,
+        "wins": 18
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -4.81,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "mse": {
+        "change": -9.73,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "quantile_loss": {
+        "change": -4.81,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       }
+      }
+     }
+    },
+    "ett2_15T": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -4.16,
+        "losses": 2,
+        "n": 20,
+        "ties": 0,
+        "wins": 18
+       },
+       "mse": {
+        "change": -9.8,
+        "losses": 3,
+        "n": 20,
+        "ties": 0,
+        "wins": 17
+       },
+       "quantile_loss": {
+        "change": -11.11,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -5.48,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -12.13,
+        "losses": 2,
+        "n": 20,
+        "ties": 0,
+        "wins": 18
+       },
+       "quantile_loss": {
+        "change": -13.22,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -0.23,
+        "losses": 10,
+        "n": 20,
+        "ties": 0,
+        "wins": 10
+       },
+       "mse": {
+        "change": -5.39,
+        "losses": 6,
+        "n": 20,
+        "ties": 0,
+        "wins": 14
+       },
+       "quantile_loss": {
+        "change": -8.94,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -4.05,
+        "losses": 2,
+        "n": 20,
+        "ties": 0,
+        "wins": 18
+       },
+       "mse": {
+        "change": -9.57,
+        "losses": 3,
+        "n": 20,
+        "ties": 0,
+        "wins": 17
+       },
+       "quantile_loss": {
+        "change": -11.09,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": 1.4,
+        "losses": 15,
+        "n": 20,
+        "ties": 0,
+        "wins": 5
+       },
+       "mse": {
+        "change": 2.65,
+        "losses": 16,
+        "n": 20,
+        "ties": 0,
+        "wins": 4
+       },
+       "quantile_loss": {
+        "change": 2.43,
+        "losses": 16,
+        "n": 20,
+        "ties": 0,
+        "wins": 4
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -3.94,
+        "losses": 2,
+        "n": 20,
+        "ties": 0,
+        "wins": 18
+       },
+       "mse": {
+        "change": -4.67,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "quantile_loss": {
+        "change": -2.38,
+        "losses": 5,
+        "n": 20,
+        "ties": 0,
+        "wins": 15
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.11,
+        "losses": 6,
+        "n": 20,
+        "ties": 0,
+        "wins": 14
+       },
+       "mse": {
+        "change": -0.26,
+        "losses": 8,
+        "n": 20,
+        "ties": 0,
+        "wins": 12
+       },
+       "quantile_loss": {
+        "change": -0.03,
+        "losses": 9,
+        "n": 20,
+        "ties": 0,
+        "wins": 11
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": -5.27,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -7.13,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -4.7,
+        "losses": 1,
+        "n": 20,
+        "ties": 0,
+        "wins": 19
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -3.83,
+        "losses": 2,
+        "n": 20,
+        "ties": 0,
+        "wins": 18
+       },
+       "mse": {
+        "change": -4.42,
+        "losses": 4,
+        "n": 20,
+        "ties": 0,
+        "wins": 16
+       },
+       "quantile_loss": {
+        "change": -2.36,
+        "losses": 5,
+        "n": 20,
+        "ties": 0,
+        "wins": 15
+       }
+      }
+     }
+    },
+    "jena_10T": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -48.83,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -62.08,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -56.6,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -48.35,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -61.94,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -56.21,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -47.64,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -61.5,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -55.67,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -48.89,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -62.13,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -56.7,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": -0.92,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -0.36,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -0.89,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -2.27,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -1.51,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -2.1,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": 0.13,
+        "losses": 16,
+        "n": 20,
+        "ties": 1,
+        "wins": 3
+       },
+       "mse": {
+        "change": 0.15,
+        "losses": 17,
+        "n": 20,
+        "ties": 1,
+        "wins": 2
+       },
+       "quantile_loss": {
+        "change": 0.21,
+        "losses": 17,
+        "n": 20,
+        "ties": 2,
+        "wins": 1
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": -1.36,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -1.15,
+        "losses": 1,
+        "n": 20,
+        "ties": 0,
+        "wins": 19
+       },
+       "quantile_loss": {
+        "change": -1.22,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -2.4,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "mse": {
+        "change": -1.66,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       },
+       "quantile_loss": {
+        "change": -2.31,
+        "losses": 0,
+        "n": 20,
+        "ties": 0,
+        "wins": 20
+       }
+      }
+     }
+    }
+   },
+   "by_model": {
+    "chronos2": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -31.95,
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       },
+       "mse": {
+        "change": -39.15,
+        "losses": 1,
+        "n": 80,
+        "ties": 0,
+        "wins": 79
+       },
+       "quantile_loss": {
+        "change": -43.29,
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -31.65,
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       },
+       "mse": {
+        "change": -39.13,
+        "losses": 1,
+        "n": 80,
+        "ties": 0,
+        "wins": 79
+       },
+       "quantile_loss": {
+        "change": -43.22,
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -30.54,
+        "losses": 5,
+        "n": 80,
+        "ties": 0,
+        "wins": 75
+       },
+       "mse": {
+        "change": -37.58,
+        "losses": 3,
+        "n": 80,
+        "ties": 0,
+        "wins": 77
+       },
+       "quantile_loss": {
+        "change": -42.35,
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -31.94,
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       },
+       "mse": {
+        "change": -39.12,
+        "losses": 1,
+        "n": 80,
+        "ties": 0,
+        "wins": 79
+       },
+       "quantile_loss": {
+        "change": -43.3,
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": -0.44,
+        "losses": 20,
+        "n": 80,
+        "ties": 30,
+        "wins": 30
+       },
+       "mse": {
+        "change": -0.04,
+        "losses": 24,
+        "n": 80,
+        "ties": 30,
+        "wins": 26
+       },
+       "quantile_loss": {
+        "change": -0.12,
+        "losses": 20,
+        "n": 80,
+        "ties": 30,
+        "wins": 30
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -2.03,
+        "losses": 5,
+        "n": 80,
+        "ties": 30,
+        "wins": 45
+       },
+       "mse": {
+        "change": -2.52,
+        "losses": 10,
+        "n": 80,
+        "ties": 30,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -1.63,
+        "losses": 7,
+        "n": 80,
+        "ties": 30,
+        "wins": 43
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.01,
+        "losses": 9,
+        "n": 80,
+        "ties": 60,
+        "wins": 11
+       },
+       "mse": {
+        "change": -0.04,
+        "losses": 17,
+        "n": 80,
+        "ties": 55,
+        "wins": 8
+       },
+       "quantile_loss": {
+        "change": 0.02,
+        "losses": 13,
+        "n": 80,
+        "ties": 59,
+        "wins": 8
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": -1.6,
+        "losses": 0,
+        "n": 80,
+        "ties": 51,
+        "wins": 29
+       },
+       "mse": {
+        "change": -2.48,
+        "losses": 1,
+        "n": 80,
+        "ties": 51,
+        "wins": 28
+       },
+       "quantile_loss": {
+        "change": -1.51,
+        "losses": 1,
+        "n": 80,
+        "ties": 51,
+        "wins": 28
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -2.02,
+        "losses": 5,
+        "n": 80,
+        "ties": 30,
+        "wins": 45
+       },
+       "mse": {
+        "change": -2.48,
+        "losses": 10,
+        "n": 80,
+        "ties": 30,
+        "wins": 40
+       },
+       "quantile_loss": {
+        "change": -1.65,
+        "losses": 7,
+        "n": 80,
+        "ties": 30,
+        "wins": 43
+       }
+      }
+     }
+    },
+    "timesfm25": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -30.18,
+        "losses": 2,
+        "n": 80,
+        "ties": 0,
+        "wins": 78
+       },
+       "mse": {
+        "change": -36.6,
+        "losses": 2,
+        "n": 80,
+        "ties": 0,
+        "wins": 78
+       },
+       "quantile_loss": {
+        "change": -36.54,
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -30.05,
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       },
+       "mse": {
+        "change": -36.88,
+        "losses": 1,
+        "n": 80,
+        "ties": 0,
+        "wins": 79
+       },
+       "quantile_loss": {
+        "change": -36.55,
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -28.95,
+        "losses": 5,
+        "n": 80,
+        "ties": 0,
+        "wins": 75
+       },
+       "mse": {
+        "change": -35.26,
+        "losses": 3,
+        "n": 80,
+        "ties": 0,
+        "wins": 77
+       },
+       "quantile_loss": {
+        "change": -35.58,
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -30.19,
+        "losses": 2,
+        "n": 80,
+        "ties": 0,
+        "wins": 78
+       },
+       "mse": {
+        "change": -36.61,
+        "losses": 2,
+        "n": 80,
+        "ties": 0,
+        "wins": 78
+       },
+       "quantile_loss": {
+        "change": -36.56,
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": -0.18,
+        "losses": 18,
+        "n": 80,
+        "ties": 30,
+        "wins": 32
+       },
+       "mse": {
+        "change": 0.45,
+        "losses": 26,
+        "n": 80,
+        "ties": 30,
+        "wins": 24
+       },
+       "quantile_loss": {
+        "change": 0.01,
+        "losses": 20,
+        "n": 80,
+        "ties": 30,
+        "wins": 30
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -1.73,
+        "losses": 4,
+        "n": 80,
+        "ties": 30,
+        "wins": 46
+       },
+       "mse": {
+        "change": -2.07,
+        "losses": 12,
+        "n": 80,
+        "ties": 30,
+        "wins": 38
+       },
+       "quantile_loss": {
+        "change": -1.5,
+        "losses": 6,
+        "n": 80,
+        "ties": 30,
+        "wins": 44
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": 0.02,
+        "losses": 14,
+        "n": 80,
+        "ties": 56,
+        "wins": 10
+       },
+       "mse": {
+        "change": 0.01,
+        "losses": 14,
+        "n": 80,
+        "ties": 55,
+        "wins": 11
+       },
+       "quantile_loss": {
+        "change": 0.03,
+        "losses": 14,
+        "n": 80,
+        "ties": 56,
+        "wins": 10
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": -1.55,
+        "losses": 0,
+        "n": 80,
+        "ties": 51,
+        "wins": 29
+       },
+       "mse": {
+        "change": -2.52,
+        "losses": 0,
+        "n": 80,
+        "ties": 51,
+        "wins": 29
+       },
+       "quantile_loss": {
+        "change": -1.51,
+        "losses": 0,
+        "n": 80,
+        "ties": 51,
+        "wins": 29
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -1.75,
+        "losses": 4,
+        "n": 80,
+        "ties": 30,
+        "wins": 46
+       },
+       "mse": {
+        "change": -2.09,
+        "losses": 12,
+        "n": 80,
+        "ties": 30,
+        "wins": 38
+       },
+       "quantile_loss": {
+        "change": -1.53,
+        "losses": 6,
+        "n": 80,
+        "ties": 30,
+        "wins": 44
+       }
+      }
+     }
+    }
+   },
+   "by_severity": {
+    "1": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -28.36,
+        "ci": [
+         -37.84,
+         -17.4
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       },
+       "mse": {
+        "change": -35.61,
+        "ci": [
+         -49.93,
+         -18.92
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       },
+       "quantile_loss": {
+        "change": -37.38,
+        "ci": [
+         -47.42,
+         -25.25
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -28.03,
+        "ci": [
+         -37.25,
+         -17.28
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       },
+       "mse": {
+        "change": -35.56,
+        "ci": [
+         -49.75,
+         -18.95
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       },
+       "quantile_loss": {
+        "change": -37.17,
+        "ci": [
+         -47.01,
+         -25.29
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -27.23,
+        "ci": [
+         -37.01,
+         -15.61
+        ],
+        "losses": 3,
+        "n": 80,
+        "ties": 0,
+        "wins": 77
+       },
+       "mse": {
+        "change": -34.2,
+        "ci": [
+         -49.14,
+         -16.99
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       },
+       "quantile_loss": {
+        "change": -36.43,
+        "ci": [
+         -46.83,
+         -23.87
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -28.34,
+        "ci": [
+         -37.83,
+         -17.35
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       },
+       "mse": {
+        "change": -35.56,
+        "ci": [
+         -49.91,
+         -18.8
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       },
+       "quantile_loss": {
+        "change": -37.37,
+        "ci": [
+         -47.42,
+         -25.21
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": -0.46,
+        "ci": [
+         -1.33,
+         0.16
+        ],
+        "losses": 18,
+        "n": 80,
+        "ties": 30,
+        "wins": 32
+       },
+       "mse": {
+        "change": -0.08,
+        "ci": [
+         -0.68,
+         0.46
+        ],
+        "losses": 25,
+        "n": 80,
+        "ties": 30,
+        "wins": 25
+       },
+       "quantile_loss": {
+        "change": -0.34,
+        "ci": [
+         -1.07,
+         0.24
+        ],
+        "losses": 20,
+        "n": 80,
+        "ties": 30,
+        "wins": 30
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -1.56,
+        "ci": [
+         -2.93,
+         -0.42
+        ],
+        "losses": 7,
+        "n": 80,
+        "ties": 30,
+        "wins": 43
+       },
+       "mse": {
+        "change": -2.14,
+        "ci": [
+         -4.63,
+         -0.2
+        ],
+        "losses": 13,
+        "n": 80,
+        "ties": 30,
+        "wins": 37
+       },
+       "quantile_loss": {
+        "change": -1.48,
+        "ci": [
+         -2.81,
+         -0.39
+        ],
+        "losses": 9,
+        "n": 80,
+        "ties": 30,
+        "wins": 41
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": -0.03,
+        "ci": [
+         -0.13,
+         0.01
+        ],
+        "losses": 8,
+        "n": 80,
+        "ties": 60,
+        "wins": 12
+       },
+       "mse": {
+        "change": -0.08,
+        "ci": [
+         -0.31,
+         0.02
+        ],
+        "losses": 11,
+        "n": 80,
+        "ties": 58,
+        "wins": 11
+       },
+       "quantile_loss": {
+        "change": -0.02,
+        "ci": [
+         -0.11,
+         0.04
+        ],
+        "losses": 8,
+        "n": 80,
+        "ties": 60,
+        "wins": 12
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": -1.1,
+        "ci": [
+         -2.54,
+         -0.07
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 52,
+        "wins": 28
+       },
+       "mse": {
+        "change": -2.06,
+        "ci": [
+         -4.73,
+         -0.03
+        ],
+        "losses": 1,
+        "n": 80,
+        "ties": 52,
+        "wins": 27
+       },
+       "quantile_loss": {
+        "change": -1.15,
+        "ci": [
+         -2.67,
+         -0.04
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 52,
+        "wins": 28
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -1.53,
+        "ci": [
+         -2.84,
+         -0.42
+        ],
+        "losses": 7,
+        "n": 80,
+        "ties": 30,
+        "wins": 43
+       },
+       "mse": {
+        "change": -2.07,
+        "ci": [
+         -4.42,
+         -0.21
+        ],
+        "losses": 13,
+        "n": 80,
+        "ties": 30,
+        "wins": 37
+       },
+       "quantile_loss": {
+        "change": -1.46,
+        "ci": [
+         -2.73,
+         -0.4
+        ],
+        "losses": 9,
+        "n": 80,
+        "ties": 30,
+        "wins": 41
+       }
+      }
+     }
+    },
+    "3": {
+     "against_topology": {
+      "G": {
+       "mae": {
+        "change": -33.68,
+        "ci": [
+         -45.29,
+         -19.77
+        ],
+        "losses": 2,
+        "n": 80,
+        "ties": 0,
+        "wins": 78
+       },
+       "mse": {
+        "change": -40.08,
+        "ci": [
+         -57.41,
+         -17.9
+        ],
+        "losses": 3,
+        "n": 80,
+        "ties": 0,
+        "wins": 77
+       },
+       "quantile_loss": {
+        "change": -42.53,
+        "ci": [
+         -53.8,
+         -28.2
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      },
+      "T": {
+       "mae": {
+        "change": -33.57,
+        "ci": [
+         -44.87,
+         -20.39
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       },
+       "mse": {
+        "change": -40.38,
+        "ci": [
+         -57.25,
+         -18.92
+        ],
+        "losses": 2,
+        "n": 80,
+        "ties": 0,
+        "wins": 78
+       },
+       "quantile_loss": {
+        "change": -42.66,
+        "ci": [
+         -53.51,
+         -29.02
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      },
+      "U": {
+       "mae": {
+        "change": -32.18,
+        "ci": [
+         -44.12,
+         -17.84
+        ],
+        "losses": 7,
+        "n": 80,
+        "ties": 0,
+        "wins": 73
+       },
+       "mse": {
+        "change": -38.58,
+        "ci": [
+         -56.5,
+         -16.55
+        ],
+        "losses": 6,
+        "n": 80,
+        "ties": 0,
+        "wins": 74
+       },
+       "quantile_loss": {
+        "change": -41.57,
+        "ci": [
+         -52.97,
+         -27.04
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      },
+      "W": {
+       "mae": {
+        "change": -33.7,
+        "ci": [
+         -45.33,
+         -19.79
+        ],
+        "losses": 2,
+        "n": 80,
+        "ties": 0,
+        "wins": 78
+       },
+       "mse": {
+        "change": -40.11,
+        "ci": [
+         -57.45,
+         -17.94
+        ],
+        "losses": 3,
+        "n": 80,
+        "ties": 0,
+        "wins": 77
+       },
+       "quantile_loss": {
+        "change": -42.57,
+        "ci": [
+         -53.84,
+         -28.23
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 0,
+        "wins": 80
+       }
+      }
+     },
+     "contrasts": {
+      "G-T": {
+       "mae": {
+        "change": -0.16,
+        "ci": [
+         -1.31,
+         1.03
+        ],
+        "losses": 20,
+        "n": 80,
+        "ties": 30,
+        "wins": 30
+       },
+       "mse": {
+        "change": 0.5,
+        "ci": [
+         -0.79,
+         2.21
+        ],
+        "losses": 25,
+        "n": 80,
+        "ties": 30,
+        "wins": 25
+       },
+       "quantile_loss": {
+        "change": 0.22,
+        "ci": [
+         -1.02,
+         1.69
+        ],
+        "losses": 20,
+        "n": 80,
+        "ties": 30,
+        "wins": 30
+       }
+      },
+      "G-U": {
+       "mae": {
+        "change": -2.2,
+        "ci": [
+         -4.0,
+         -0.74
+        ],
+        "losses": 2,
+        "n": 80,
+        "ties": 30,
+        "wins": 48
+       },
+       "mse": {
+        "change": -2.45,
+        "ci": [
+         -5.84,
+         -0.24
+        ],
+        "losses": 9,
+        "n": 80,
+        "ties": 30,
+        "wins": 41
+       },
+       "quantile_loss": {
+        "change": -1.65,
+        "ci": [
+         -3.45,
+         -0.23
+        ],
+        "losses": 4,
+        "n": 80,
+        "ties": 30,
+        "wins": 46
+       }
+      },
+      "G-W": {
+       "mae": {
+        "change": 0.04,
+        "ci": [
+         -0.0,
+         0.1
+        ],
+        "losses": 15,
+        "n": 80,
+        "ties": 56,
+        "wins": 9
+       },
+       "mse": {
+        "change": 0.05,
+        "ci": [
+         -0.0,
+         0.13
+        ],
+        "losses": 20,
+        "n": 80,
+        "ties": 52,
+        "wins": 8
+       },
+       "quantile_loss": {
+        "change": 0.07,
+        "ci": [
+         -0.0,
+         0.16
+        ],
+        "losses": 19,
+        "n": 80,
+        "ties": 55,
+        "wins": 6
+       }
+      },
+      "T-U": {
+       "mae": {
+        "change": -2.04,
+        "ci": [
+         -4.39,
+         -0.24
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 50,
+        "wins": 30
+       },
+       "mse": {
+        "change": -2.93,
+        "ci": [
+         -6.78,
+         -0.16
+        ],
+        "losses": 0,
+        "n": 80,
+        "ties": 50,
+        "wins": 30
+       },
+       "quantile_loss": {
+        "change": -1.86,
+        "ci": [
+         -4.11,
+         -0.2
+        ],
+        "losses": 1,
+        "n": 80,
+        "ties": 50,
+        "wins": 29
+       }
+      },
+      "W-U": {
+       "mae": {
+        "change": -2.24,
+        "ci": [
+         -4.04,
+         -0.76
+        ],
+        "losses": 2,
+        "n": 80,
+        "ties": 30,
+        "wins": 48
+       },
+       "mse": {
+        "change": -2.5,
+        "ci": [
+         -5.88,
+         -0.27
+        ],
+        "losses": 9,
+        "n": 80,
+        "ties": 30,
+        "wins": 41
+       },
+       "quantile_loss": {
+        "change": -1.71,
+        "ci": [
+         -3.5,
+         -0.29
+        ],
+        "losses": 4,
+        "n": 80,
+        "ties": 30,
+        "wins": 46
+       }
+      }
+     }
+    }
+   },
+   "cells": 160,
+   "checks": {
+    "by_dataset_model": {
+     "bitbrains_fast_5T|chronos2": 2.8117234810542555e-07,
+     "bitbrains_fast_5T|timesfm25": 8.600748859384324e-07,
+     "bitbrains_rnd_5T|chronos2": 1.0687889680457749e-07,
+     "bitbrains_rnd_5T|timesfm25": 2.2656235131845696e-07,
+     "bizitobs_application|chronos2": 2.453169404921614e-07,
+     "bizitobs_application|timesfm25": 9.045189222644981e-07,
+     "bizitobs_l2c_5T|chronos2": 2.3321517357000424e-07,
+     "bizitobs_l2c_5T|timesfm25": 1.7723944832843178e-06,
+     "bizitobs_service|chronos2": 1.4140487439570627e-07,
+     "bizitobs_service|timesfm25": 1.9530132357660001e-07,
+     "ett1_15T|chronos2": 2.935495854419367e-07,
+     "ett1_15T|timesfm25": 4.2553199249823574e-07,
+     "ett2_15T|chronos2": 3.210602350738829e-07,
+     "ett2_15T|timesfm25": 1.9032260919355268e-07,
+     "jena_10T|chronos2": 1.6485492931075583e-06,
+     "jena_10T|timesfm25": 4.942511217656244e-06
+    },
+    "cells_compared": 480,
+    "gate_equals_weight_times_threshold": true,
+    "gate_vectors_compared": 16,
+    "gate_vectors_equal_archive": 16,
+    "max_relative_difference": 4.942511217656244e-06,
+    "passed": true
+   },
+   "components": {
+    "bitbrains_fast_5T": {
+     "active": 2,
+     "active_weight_below_0.9": 0,
+     "active_weight_below_0.99": 0,
+     "active_weight_below_one": 0,
+     "channels": 2,
+     "closed": 0,
+     "closed_with_positive_weight": 0,
+     "improvements": [
+      0.998627050872231,
+      0.9986293632036143
+     ],
+     "min_active_weight": 1.0,
+     "weights": [
+      1.0,
+      1.0
+     ]
+    },
+    "bitbrains_rnd_5T": {
+     "active": 2,
+     "active_weight_below_0.9": 0,
+     "active_weight_below_0.99": 0,
+     "active_weight_below_one": 0,
+     "channels": 2,
+     "closed": 0,
+     "closed_with_positive_weight": 0,
+     "improvements": [
+      0.9991266630179777,
+      0.9991284865163144
+     ],
+     "min_active_weight": 1.0,
+     "weights": [
+      1.0,
+      1.0
+     ]
+    },
+    "bizitobs_application": {
+     "active": 2,
+     "active_weight_below_0.9": 1,
+     "active_weight_below_0.99": 1,
+     "active_weight_below_one": 1,
+     "channels": 2,
+     "closed": 0,
+     "closed_with_positive_weight": 0,
+     "improvements": [
+      0.9080296923670343,
+      0.8847431098795497
+     ],
+     "min_active_weight": 0.8774267198942012,
+     "weights": [
+      0.8774267198942012,
+      1.0
+     ]
+    },
+    "bizitobs_l2c_5T": {
+     "active": 7,
+     "active_weight_below_0.9": 0,
+     "active_weight_below_0.99": 3,
+     "active_weight_below_one": 4,
+     "channels": 7,
+     "closed": 0,
+     "closed_with_positive_weight": 0,
+     "improvements": [
+      0.45031784446144174,
+      0.9207887846833063,
+      0.7253208615766936,
+      0.8605596817600969,
+      0.9466897849250568,
+      0.8478239759635807,
+      0.869415362134828
+     ],
+     "min_active_weight": 0.9130333808396066,
+     "weights": [
+      0.918001065456052,
+      0.999622444598474,
+      0.9627941338010304,
+      1.0,
+      1.0,
+      1.0,
+      0.9130333808396066
+     ]
+    },
+    "bizitobs_service": {
+     "active": 2,
+     "active_weight_below_0.9": 0,
+     "active_weight_below_0.99": 0,
+     "active_weight_below_one": 0,
+     "channels": 2,
+     "closed": 0,
+     "closed_with_positive_weight": 0,
+     "improvements": [
+      0.06612709894979238,
+      0.06537320056653725
+     ],
+     "min_active_weight": 1.0,
+     "weights": [
+      1.0,
+      1.0
+     ]
+    },
+    "ett1_15T": {
+     "active": 6,
+     "active_weight_below_0.9": 1,
+     "active_weight_below_0.99": 2,
+     "active_weight_below_one": 3,
+     "channels": 7,
+     "closed": 1,
+     "closed_with_positive_weight": 0,
+     "improvements": [
+      0.9967522898231161,
+      0.9613421246308782,
+      0.9966776123912355,
+      0.9516017801824562,
+      0.8510980692825805,
+      0.6207937821966998,
+      2.3012098294327933e-16
+     ],
+     "min_active_weight": 0.7521742872811865,
+     "weights": [
+      1.0,
+      1.0,
+      0.9987109862318478,
+      0.9536678794781995,
+      1.0,
+      0.7521742872811865,
+      0.0
+     ]
+    },
+    "ett2_15T": {
+     "active": 5,
+     "active_weight_below_0.9": 1,
+     "active_weight_below_0.99": 3,
+     "active_weight_below_one": 3,
+     "channels": 7,
+     "closed": 2,
+     "closed_with_positive_weight": 1,
+     "improvements": [
+      0.793689095449102,
+      0.9340287351671556,
+      1.4070341970369369e-16,
+      0.9001349808194813,
+      0.6016319029422732,
+      0.007274849951218798,
+      0.1417302870384747
+     ],
+     "min_active_weight": 0.4192932966691868,
+     "weights": [
+      1.0,
+      0.9685862683004536,
+      0.0,
+      0.9023627888220477,
+      1.0,
+      0.027261198319955948,
+      0.4192932966691868
+     ]
+    },
+    "jena_10T": {
+     "active": 19,
+     "active_weight_below_0.9": 1,
+     "active_weight_below_0.99": 1,
+     "active_weight_below_one": 9,
+     "channels": 21,
+     "closed": 2,
+     "closed_with_positive_weight": 1,
+     "improvements": [
+      0.9987615541950025,
+      0.9999623291008941,
+      0.9999398624681758,
+      0.9929250854787726,
+      0.9716608553021667,
+      0.999989308851842,
+      0.9999426243232034,
+      0.9999866254547204,
+      0.9999784005467441,
+      0.9999791695058603,
+      0.999912464343118,
+      0.9138097155473529,
+      0.772543558554301,
+      0.0017851435335781121,
+      0.38247946484774475,
+      0.1571017081233239,
+      0.9986994679124126,
+      0.9987772118785927,
+      0.9817859553975299,
+      0.9805797925767243,
+      2.8180208606108377e-16
+     ],
+     "min_active_weight": 0.4547649980255809,
+     "weights": [
+      1.0,
+      0.9961349675844232,
+      0.9979381997317736,
+      1.0,
+      1.0,
+      0.998250229074147,
+      0.99804625642206,
+      0.9970957323634997,
+      1.0,
+      1.0,
+      0.9993111882547707,
+      1.0,
+      1.0,
+      0.1546328822287868,
+      0.4547649980255809,
+      1.0,
+      1.0,
+      0.9978053625364518,
+      0.9907183475513723,
+      1.0,
+      0.0
+     ]
+    }
+   },
+   "datasets": [
+    "ett1_15T",
+    "ett2_15T",
+    "jena_10T",
+    "bitbrains_fast_5T",
+    "bitbrains_rnd_5T",
+    "bizitobs_application",
+    "bizitobs_service",
+    "bizitobs_l2c_5T"
+   ],
+   "pooled": {
+    "against_topology": {
+     "G": {
+      "mae": {
+       "change": -31.07,
+       "ci": [
+        -41.24,
+        -18.72
+       ],
+       "losses": 2,
+       "n": 160,
+       "ties": 0,
+       "wins": 158
+      },
+      "mse": {
+       "change": -37.89,
+       "ci": [
+        -53.39,
+        -18.91
+       ],
+       "losses": 3,
+       "n": 160,
+       "ties": 0,
+       "wins": 157
+      },
+      "quantile_loss": {
+       "change": -40.01,
+       "ci": [
+        -50.1,
+        -26.69
+       ],
+       "losses": 0,
+       "n": 160,
+       "ties": 0,
+       "wins": 160
+      }
+     },
+     "T": {
+      "mae": {
+       "change": -30.86,
+       "ci": [
+        -40.72,
+        -18.94
+       ],
+       "losses": 0,
+       "n": 160,
+       "ties": 0,
+       "wins": 160
+      },
+      "mse": {
+       "change": -38.02,
+       "ci": [
+        -53.24,
+        -19.37
+       ],
+       "losses": 2,
+       "n": 160,
+       "ties": 0,
+       "wins": 158
+      },
+      "quantile_loss": {
+       "change": -39.97,
+       "ci": [
+        -49.76,
+        -27.26
+       ],
+       "losses": 0,
+       "n": 160,
+       "ties": 0,
+       "wins": 160
+      }
+     },
+     "U": {
+      "mae": {
+       "change": -29.75,
+       "ci": [
+        -40.25,
+        -17.0
+       ],
+       "losses": 10,
+       "n": 160,
+       "ties": 0,
+       "wins": 150
+      },
+      "mse": {
+       "change": -36.43,
+       "ci": [
+        -52.71,
+        -17.31
+       ],
+       "losses": 6,
+       "n": 160,
+       "ties": 0,
+       "wins": 154
+      },
+      "quantile_loss": {
+       "change": -39.06,
+       "ci": [
+        -49.43,
+        -25.4
+       ],
+       "losses": 0,
+       "n": 160,
+       "ties": 0,
+       "wins": 160
+      }
+     },
+     "W": {
+      "mae": {
+       "change": -31.07,
+       "ci": [
+        -41.25,
+        -18.7
+       ],
+       "losses": 2,
+       "n": 160,
+       "ties": 0,
+       "wins": 158
+      },
+      "mse": {
+       "change": -37.88,
+       "ci": [
+        -53.41,
+        -18.89
+       ],
+       "losses": 3,
+       "n": 160,
+       "ties": 0,
+       "wins": 157
+      },
+      "quantile_loss": {
+       "change": -40.02,
+       "ci": [
+        -50.12,
+        -26.69
+       ],
+       "losses": 0,
+       "n": 160,
+       "ties": 0,
+       "wins": 160
+      }
+     }
+    },
+    "contrasts": {
+     "G-T": {
+      "mae": {
+       "change": -0.31,
+       "ci": [
+        -1.26,
+        0.53
+       ],
+       "losses": 38,
+       "n": 160,
+       "ties": 60,
+       "wins": 62
+      },
+      "mse": {
+       "change": 0.21,
+       "ci": [
+        -0.58,
+        1.16
+       ],
+       "losses": 50,
+       "n": 160,
+       "ties": 60,
+       "wins": 50
+      },
+      "quantile_loss": {
+       "change": -0.06,
+       "ci": [
+        -0.96,
+        0.92
+       ],
+       "losses": 40,
+       "n": 160,
+       "ties": 60,
+       "wins": 60
+      }
+     },
+     "G-U": {
+      "mae": {
+       "change": -1.88,
+       "ci": [
+        -3.18,
+        -0.66
+       ],
+       "losses": 9,
+       "n": 160,
+       "ties": 60,
+       "wins": 91
+      },
+      "mse": {
+       "change": -2.3,
+       "ci": [
+        -4.82,
+        -0.39
+       ],
+       "losses": 22,
+       "n": 160,
+       "ties": 60,
+       "wins": 78
+      },
+      "quantile_loss": {
+       "change": -1.57,
+       "ci": [
+        -2.79,
+        -0.52
+       ],
+       "losses": 13,
+       "n": 160,
+       "ties": 60,
+       "wins": 87
+      }
+     },
+     "G-W": {
+      "mae": {
+       "change": 0.0,
+       "ci": [
+        -0.05,
+        0.05
+       ],
+       "losses": 23,
+       "n": 160,
+       "ties": 116,
+       "wins": 21
+      },
+      "mse": {
+       "change": -0.01,
+       "ci": [
+        -0.12,
+        0.06
+       ],
+       "losses": 31,
+       "n": 160,
+       "ties": 110,
+       "wins": 19
+      },
+      "quantile_loss": {
+       "change": 0.02,
+       "ci": [
+        -0.03,
+        0.09
+       ],
+       "losses": 27,
+       "n": 160,
+       "ties": 115,
+       "wins": 18
+      }
+     },
+     "T-U": {
+      "mae": {
+       "change": -1.57,
+       "ci": [
+        -3.36,
+        -0.13
+       ],
+       "losses": 0,
+       "n": 160,
+       "ties": 102,
+       "wins": 58
+      },
+      "mse": {
+       "change": -2.5,
+       "ci": [
+        -5.58,
+        -0.08
+       ],
+       "losses": 1,
+       "n": 160,
+       "ties": 102,
+       "wins": 57
+      },
+      "quantile_loss": {
+       "change": -1.51,
+       "ci": [
+        -3.24,
+        -0.11
+       ],
+       "losses": 1,
+       "n": 160,
+       "ties": 102,
+       "wins": 57
+      }
+     },
+     "W-U": {
+      "mae": {
+       "change": -1.88,
+       "ci": [
+        -3.18,
+        -0.67
+       ],
+       "losses": 9,
+       "n": 160,
+       "ties": 60,
+       "wins": 91
+      },
+      "mse": {
+       "change": -2.28,
+       "ci": [
+        -4.79,
+        -0.41
+       ],
+       "losses": 22,
+       "n": 160,
+       "ties": 60,
+       "wins": 78
+      },
+      "quantile_loss": {
+       "change": -1.59,
+       "ci": [
+        -2.81,
+        -0.53
+       ],
+       "losses": 13,
+       "n": 160,
+       "ties": 60,
+       "wins": 87
+      }
+     }
+    }
+   },
+   "reconstruction": {
+    "active": {
+     "G": {
+      "better_than_fallback": 43,
+      "channels": 45,
+      "geometric_mean_ratio": 0.11719450524103138,
+      "worse_than_fallback": 2
+     },
+     "T": {
+      "better_than_fallback": 42,
+      "channels": 45,
+      "geometric_mean_ratio": 0.11823840221743301,
+      "worse_than_fallback": 3
+     },
+     "U": {
+      "better_than_fallback": 42,
+      "channels": 45,
+      "geometric_mean_ratio": 0.11823840221743301,
+      "worse_than_fallback": 3
+     },
+     "W": {
+      "better_than_fallback": 43,
+      "channels": 45,
+      "geometric_mean_ratio": 0.11719449636594283,
+      "worse_than_fallback": 2
+     }
+    },
+    "active_weight_below_one": {
+     "G": {
+      "better_than_fallback": 19,
+      "channels": 20,
+      "geometric_mean_ratio": 0.16825095234974982,
+      "worse_than_fallback": 1
+     },
+     "T": {
+      "better_than_fallback": 18,
+      "channels": 20,
+      "geometric_mean_ratio": 0.17164176101364664,
+      "worse_than_fallback": 2
+     },
+     "U": {
+      "better_than_fallback": 18,
+      "channels": 20,
+      "geometric_mean_ratio": 0.17164176101364664,
+      "worse_than_fallback": 2
+     },
+     "W": {
+      "better_than_fallback": 19,
+      "channels": 20,
+      "geometric_mean_ratio": 0.1682509236812168,
+      "worse_than_fallback": 1
+     }
+    },
+    "active_weight_one": {
+     "G": {
+      "better_than_fallback": 24,
+      "channels": 25,
+      "geometric_mean_ratio": 0.08775402088218932,
+      "worse_than_fallback": 1
+     },
+     "T": {
+      "better_than_fallback": 24,
+      "channels": 25,
+      "geometric_mean_ratio": 0.08775402088218932,
+      "worse_than_fallback": 1
+     },
+     "U": {
+      "better_than_fallback": 24,
+      "channels": 25,
+      "geometric_mean_ratio": 0.08775402088218932,
+      "worse_than_fallback": 1
+     },
+     "W": {
+      "better_than_fallback": 24,
+      "channels": 25,
+      "geometric_mean_ratio": 0.08775402088218932,
+      "worse_than_fallback": 1
+     }
+    },
+    "all": {
+     "G": {
+      "better_than_fallback": 43,
+      "channels": 50,
+      "geometric_mean_ratio": 0.14521668715389818,
+      "worse_than_fallback": 2
+     },
+     "T": {
+      "better_than_fallback": 42,
+      "channels": 50,
+      "geometric_mean_ratio": 0.14638032165304313,
+      "worse_than_fallback": 3
+     },
+     "U": {
+      "better_than_fallback": 42,
+      "channels": 50,
+      "geometric_mean_ratio": 0.16508183421660216,
+      "worse_than_fallback": 8
+     },
+     "W": {
+      "better_than_fallback": 45,
+      "channels": 50,
+      "geometric_mean_ratio": 0.14500765069774812,
+      "worse_than_fallback": 2
+     }
+    },
+    "closed": {
+     "G": {
+      "better_than_fallback": 0,
+      "channels": 5,
+      "geometric_mean_ratio": 1.0,
+      "worse_than_fallback": 0
+     },
+     "T": {
+      "better_than_fallback": 0,
+      "channels": 5,
+      "geometric_mean_ratio": 1.0,
+      "worse_than_fallback": 0
+     },
+     "U": {
+      "better_than_fallback": 0,
+      "channels": 5,
+      "geometric_mean_ratio": 3.3278664184030102,
+      "worse_than_fallback": 5
+     },
+     "W": {
+      "better_than_fallback": 2,
+      "channels": 5,
+      "geometric_mean_ratio": 0.9856987635332033,
+      "worse_than_fallback": 0
+     }
+    },
+    "per_channel": {
+     "bitbrains_fast_5T|0|G": 0.0008965139610227642,
+     "bitbrains_fast_5T|0|T": 0.0008965139610227642,
+     "bitbrains_fast_5T|0|U": 0.0008965139610227642,
+     "bitbrains_fast_5T|0|W": 0.0008965139610227642,
+     "bitbrains_fast_5T|1|G": 0.001055080186488238,
+     "bitbrains_fast_5T|1|T": 0.001055080186488238,
+     "bitbrains_fast_5T|1|U": 0.001055080186488238,
+     "bitbrains_fast_5T|1|W": 0.001055080186488238,
+     "bitbrains_rnd_5T|0|G": 0.0012738645842238243,
+     "bitbrains_rnd_5T|0|T": 0.0012738645842238243,
+     "bitbrains_rnd_5T|0|U": 0.0012738645842238243,
+     "bitbrains_rnd_5T|0|W": 0.0012738645842238243,
+     "bitbrains_rnd_5T|1|G": 0.005177768921147791,
+     "bitbrains_rnd_5T|1|T": 0.005177768921147791,
+     "bitbrains_rnd_5T|1|U": 0.005177768921147791,
+     "bitbrains_rnd_5T|1|W": 0.005177768921147791,
+     "bizitobs_application|0|G": 0.1176918311355521,
+     "bizitobs_application|0|T": 0.11527044121906005,
+     "bizitobs_application|0|U": 0.11527044121906005,
+     "bizitobs_application|0|W": 0.1176918311355521,
+     "bizitobs_application|1|G": 0.11816912098536939,
+     "bizitobs_application|1|T": 0.11816912098536939,
+     "bizitobs_application|1|U": 0.11816912098536939,
+     "bizitobs_application|1|W": 0.11816912098536939,
+     "bizitobs_l2c_5T|0|G": 0.636448596315321,
+     "bizitobs_l2c_5T|0|T": 0.7225342260336293,
+     "bizitobs_l2c_5T|0|U": 0.7225342260336293,
+     "bizitobs_l2c_5T|0|W": 0.6364485346404998,
+     "bizitobs_l2c_5T|1|G": 0.14187370817676806,
+     "bizitobs_l2c_5T|1|T": 0.14182681669115507,
+     "bizitobs_l2c_5T|1|U": 0.14182681669115507,
+     "bizitobs_l2c_5T|1|W": 0.14187370817676806,
+     "bizitobs_l2c_5T|2|G": 0.5369892491589439,
+     "bizitobs_l2c_5T|2|T": 0.5337305673029972,
+     "bizitobs_l2c_5T|2|U": 0.5337305673029972,
+     "bizitobs_l2c_5T|2|W": 0.5369892298464046,
+     "bizitobs_l2c_5T|3|G": 0.30234386462868146,
+     "bizitobs_l2c_5T|3|T": 0.30234386462868146,
+     "bizitobs_l2c_5T|3|U": 0.30234386462868146,
+     "bizitobs_l2c_5T|3|W": 0.30234386462868146,
+     "bizitobs_l2c_5T|4|G": 0.145903361682648,
+     "bizitobs_l2c_5T|4|T": 0.145903361682648,
+     "bizitobs_l2c_5T|4|U": 0.145903361682648,
+     "bizitobs_l2c_5T|4|W": 0.145903361682648,
+     "bizitobs_l2c_5T|5|G": 0.14947915873014642,
+     "bizitobs_l2c_5T|5|T": 0.14947915873014642,
+     "bizitobs_l2c_5T|5|U": 0.14947915873014642,
+     "bizitobs_l2c_5T|5|W": 0.14947915873014642,
+     "bizitobs_l2c_5T|6|G": 0.24087049474675085,
+     "bizitobs_l2c_5T|6|T": 0.2413722000003743,
+     "bizitobs_l2c_5T|6|U": 0.2413722000003743,
+     "bizitobs_l2c_5T|6|W": 0.24087049474675085,
+     "bizitobs_service|0|G": 0.9223739066302746,
+     "bizitobs_service|0|T": 0.9223739066302746,
+     "bizitobs_service|0|U": 0.9223739066302746,
+     "bizitobs_service|0|W": 0.9223739066302746,
+     "bizitobs_service|1|G": 0.9126066316477699,
+     "bizitobs_service|1|T": 0.9126066316477699,
+     "bizitobs_service|1|U": 0.9126066316477699,
+     "bizitobs_service|1|W": 0.9126066316477699,
+     "ett1_15T|0|G": 0.3953678816790757,
+     "ett1_15T|0|T": 0.3953678816790757,
+     "ett1_15T|0|U": 0.3953678816790757,
+     "ett1_15T|0|W": 0.3953678816790757,
+     "ett1_15T|1|G": 0.3097406486676753,
+     "ett1_15T|1|T": 0.3097406486676753,
+     "ett1_15T|1|U": 0.3097406486676753,
+     "ett1_15T|1|W": 0.3097406486676753,
+     "ett1_15T|2|G": 0.37776854657234055,
+     "ett1_15T|2|T": 0.377766963583137,
+     "ett1_15T|2|U": 0.377766963583137,
+     "ett1_15T|2|W": 0.37776854657234055,
+     "ett1_15T|3|G": 0.3793669699673701,
+     "ett1_15T|3|T": 0.3868577139141815,
+     "ett1_15T|3|U": 0.3868577139141815,
+     "ett1_15T|3|W": 0.3793669699673701,
+     "ett1_15T|4|G": 0.5018394051260798,
+     "ett1_15T|4|T": 0.5018394051260798,
+     "ett1_15T|4|U": 0.5018394051260798,
+     "ett1_15T|4|W": 0.5018394051260798,
+     "ett1_15T|5|G": 0.4754629981431682,
+     "ett1_15T|5|T": 0.3975897735622571,
+     "ett1_15T|5|U": 0.3975897735622571,
+     "ett1_15T|5|W": 0.47546296626120144,
+     "ett1_15T|6|G": 1.0,
+     "ett1_15T|6|T": 1.0,
+     "ett1_15T|6|U": 3.8418689242521538,
+     "ett1_15T|6|W": 1.0,
+     "ett2_15T|0|G": 0.8143268477515928,
+     "ett2_15T|0|T": 0.8143268477515928,
+     "ett2_15T|0|U": 0.8143268477515928,
+     "ett2_15T|0|W": 0.8143268477515928,
+     "ett2_15T|1|G": 1.7457659059018606,
+     "ett2_15T|1|T": 1.8296401427626738,
+     "ett2_15T|1|U": 1.8296401427626738,
+     "ett2_15T|1|W": 1.7457657892315288,
+     "ett2_15T|2|G": 1.0,
+     "ett2_15T|2|T": 1.0,
+     "ett2_15T|2|U": 2.4180187266620043,
+     "ett2_15T|2|W": 1.0,
+     "ett2_15T|3|G": 0.5956461757839978,
+     "ett2_15T|3|T": 0.6205053057978124,
+     "ett2_15T|3|U": 0.6205053057978124,
+     "ett2_15T|3|W": 0.595646175560232,
+     "ett2_15T|4|G": 1.041763118960298,
+     "ett2_15T|4|T": 1.041763118960298,
+     "ett2_15T|4|U": 1.041763118960298,
+     "ett2_15T|4|W": 1.041763118960298,
+     "ett2_15T|5|G": 1.0,
+     "ett2_15T|5|T": 1.0,
+     "ett2_15T|5|U": 5.37242580760607,
+     "ett2_15T|5|W": 0.9789476728652117,
+     "ett2_15T|6|G": 0.558781088636503,
+     "ett2_15T|6|T": 0.35565716634380384,
+     "ett2_15T|6|U": 0.35565716634380384,
+     "ett2_15T|6|W": 0.5587811133428646,
+     "jena_10T|0|G": 0.2802205893484264,
+     "jena_10T|0|T": 0.2802205893484264,
+     "jena_10T|0|U": 0.2802205893484264,
+     "jena_10T|0|W": 0.2802205893484264,
+     "jena_10T|10|G": 0.13443026834578806,
+     "jena_10T|10|T": 0.13461668537435498,
+     "jena_10T|10|U": 0.13461668537435498,
+     "jena_10T|10|W": 0.13443019871948794,
+     "jena_10T|11|G": 0.3393520473470969,
+     "jena_10T|11|T": 0.3393520473470969,
+     "jena_10T|11|U": 0.3393520473470969,
+     "jena_10T|11|W": 0.3393520473470969,
+     "jena_10T|12|G": 0.407851778202394,
+     "jena_10T|12|T": 0.407851778202394,
+     "jena_10T|12|U": 0.407851778202394,
+     "jena_10T|12|W": 0.407851778202394,
+     "jena_10T|13|G": 1.0,
+     "jena_10T|13|T": 1.0,
+     "jena_10T|13|U": 1.0276453215641528,
+     "jena_10T|13|W": 0.9505207029975883,
+     "jena_10T|14|G": 0.8863009512092377,
+     "jena_10T|14|T": 1.903594906163707,
+     "jena_10T|14|U": 1.903594906163707,
+     "jena_10T|14|W": 0.886300926888184,
+     "jena_10T|15|G": 0.8903727872518494,
+     "jena_10T|15|T": 0.8903727872518494,
+     "jena_10T|15|U": 0.8903727872518494,
+     "jena_10T|15|W": 0.8903727872518494,
+     "jena_10T|16|G": 0.08484083937843077,
+     "jena_10T|16|T": 0.08484083937843077,
+     "jena_10T|16|U": 0.08484083937843077,
+     "jena_10T|16|W": 0.08484083937843077,
+     "jena_10T|17|G": 0.08442855586801175,
+     "jena_10T|17|T": 0.0849736513667292,
+     "jena_10T|17|U": 0.0849736513667292,
+     "jena_10T|17|W": 0.08442855586801175,
+     "jena_10T|18|G": 0.08333303059597959,
+     "jena_10T|18|T": 0.08534247541090406,
+     "jena_10T|18|U": 0.08534247541090406,
+     "jena_10T|18|W": 0.08333301507906929,
+     "jena_10T|19|G": 0.02367689365234063,
+     "jena_10T|19|T": 0.02367689365234063,
+     "jena_10T|19|U": 0.02367689365234063,
+     "jena_10T|19|W": 0.02367689365234063,
+     "jena_10T|1|G": 0.010578328806787052,
+     "jena_10T|1|T": 0.010354016150297837,
+     "jena_10T|1|U": 0.010354016150297837,
+     "jena_10T|1|W": 0.010578310474297697,
+     "jena_10T|20|G": 1.0,
+     "jena_10T|20|T": 1.0,
+     "jena_10T|20|U": 7.958176127074853,
+     "jena_10T|20|W": 1.0,
+     "jena_10T|2|G": 0.017076478923457032,
+     "jena_10T|2|T": 0.017110156583918002,
+     "jena_10T|2|U": 0.017110156583918002,
+     "jena_10T|2|W": 0.017076478380587273,
+     "jena_10T|3|G": 0.020156403718130603,
+     "jena_10T|3|T": 0.020156403718130603,
+     "jena_10T|3|U": 0.020156403718130603,
+     "jena_10T|3|W": 0.020156403718130603,
+     "jena_10T|4|G": 0.14298316959857602,
+     "jena_10T|4|T": 0.14298316959857602,
+     "jena_10T|4|U": 0.14298316959857602,
+     "jena_10T|4|W": 0.14298316959857602,
+     "jena_10T|5|G": 0.03071006445143984,
+     "jena_10T|5|T": 0.031179969979231954,
+     "jena_10T|5|U": 0.031179969979231954,
+     "jena_10T|5|W": 0.030710157456183416,
+     "jena_10T|6|G": 0.011328956702873205,
+     "jena_10T|6|T": 0.011484826274292826,
+     "jena_10T|6|U": 0.011484826274292826,
+     "jena_10T|6|W": 0.011328947820376592,
+     "jena_10T|7|G": 0.11526591496427031,
+     "jena_10T|7|T": 0.11702431294182111,
+     "jena_10T|7|U": 0.11702431294182111,
+     "jena_10T|7|W": 0.11526557689682668,
+     "jena_10T|8|G": 0.009722465489480726,
+     "jena_10T|8|T": 0.009722465489480726,
+     "jena_10T|8|U": 0.009722465489480726,
+     "jena_10T|8|W": 0.009722465489480726,
+     "jena_10T|9|G": 0.009203744206190414,
+     "jena_10T|9|T": 0.009203744206190414,
+     "jena_10T|9|U": 0.009203744206190414,
+     "jena_10T|9|W": 0.009203744206190414
+    }
+   }
+  }
+ }
+}

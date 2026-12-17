@@ -1,0 +1,155 @@
+{
+ "configurations": {
+  "bitbrains_fast_5T": {
+   "channels": 2,
+   "cpu_seconds": 0.40282915399999997,
+   "fitted_statistics": 7,
+   "series": 1250,
+   "standardization_constants": 5000,
+   "training_rows_before_thinning": 9660000
+  },
+  "bitbrains_fast_H": {
+   "channels": 2,
+   "cpu_seconds": 0.0757317869999996,
+   "fitted_statistics": 7,
+   "series": 1250,
+   "standardization_constants": 5000,
+   "training_rows_before_thinning": 721250
+  },
+  "bitbrains_rnd_5T": {
+   "channels": 2,
+   "cpu_seconds": 0.1620557619999996,
+   "fitted_statistics": 7,
+   "series": 500,
+   "standardization_constants": 2000,
+   "training_rows_before_thinning": 3864000
+  },
+  "bitbrains_rnd_H": {
+   "channels": 2,
+   "cpu_seconds": 0.029172686999999975,
+   "fitted_statistics": 7,
+   "series": 500,
+   "standardization_constants": 2000,
+   "training_rows_before_thinning": 288000
+  },
+  "bizitobs_application": {
+   "channels": 2,
+   "cpu_seconds": 0.00049151799999958,
+   "fitted_statistics": 7,
+   "series": 1,
+   "standardization_constants": 4,
+   "training_rows_before_thinning": 7874
+  },
+  "bizitobs_l2c_5T": {
+   "channels": 7,
+   "cpu_seconds": 0.004293354999999721,
+   "fitted_statistics": 42,
+   "series": 1,
+   "standardization_constants": 14,
+   "training_rows_before_thinning": 30960
+  },
+  "bizitobs_l2c_H": {
+   "channels": 7,
+   "cpu_seconds": 0.0008462089999996536,
+   "fitted_statistics": 42,
+   "series": 1,
+   "standardization_constants": 14,
+   "training_rows_before_thinning": 2328
+  },
+  "bizitobs_service": {
+   "channels": 2,
+   "cpu_seconds": 0.006708407000000527,
+   "fitted_statistics": 7,
+   "series": 21,
+   "standardization_constants": 84,
+   "training_rows_before_thinning": 165375
+  },
+  "ett1_15T": {
+   "channels": 7,
+   "cpu_seconds": 0.007620811000000005,
+   "fitted_statistics": 42,
+   "series": 1,
+   "standardization_constants": 14,
+   "training_rows_before_thinning": 68672
+  },
+  "ett1_H": {
+   "channels": 7,
+   "cpu_seconds": 0.0025856800000001456,
+   "fitted_statistics": 42,
+   "series": 1,
+   "standardization_constants": 14,
+   "training_rows_before_thinning": 16412
+  },
+  "ett2_15T": {
+   "channels": 7,
+   "cpu_seconds": 0.0072187430000001385,
+   "fitted_statistics": 42,
+   "series": 1,
+   "standardization_constants": 14,
+   "training_rows_before_thinning": 68672
+  },
+  "ett2_H": {
+   "channels": 7,
+   "cpu_seconds": 0.0023934990000000766,
+   "fitted_statistics": 42,
+   "series": 1,
+   "standardization_constants": 14,
+   "training_rows_before_thinning": 16412
+  },
+  "jena_10T": {
+   "channels": 21,
+   "cpu_seconds": 0.019997643000000176,
+   "fitted_statistics": 273,
+   "series": 1,
+   "standardization_constants": 42,
+   "training_rows_before_thinning": 51696
+  },
+  "jena_H": {
+   "channels": 21,
+   "cpu_seconds": 0.009139858000000167,
+   "fitted_statistics": 273,
+   "series": 1,
+   "standardization_constants": 42,
+   "training_rows_before_thinning": 7824
+  },
+  "uci_appliances_10T": {
+   "channels": 27,
+   "cpu_seconds": 0.018860658999999558,
+   "fitted_statistics": 432,
+   "series": 1,
+   "standardization_constants": 54,
+   "training_rows_before_thinning": 18727
+  },
+  "uci_beijing_no2_H": {
+   "channels": 12,
+   "cpu_seconds": 0.008844974000000505,
+   "fitted_statistics": 102,
+   "series": 1,
+   "standardization_constants": 24,
+   "training_rows_before_thinning": 34056
+  },
+  "uci_beijing_pm10_H": {
+   "channels": 12,
+   "cpu_seconds": 0.008946998000000761,
+   "fitted_statistics": 102,
+   "series": 1,
+   "standardization_constants": 24,
+   "training_rows_before_thinning": 34056
+  },
+  "uci_beijing_pm25_H": {
+   "channels": 12,
+   "cpu_seconds": 0.009258330999999842,
+   "fitted_statistics": 102,
+   "series": 1,
+   "standardization_constants": 24,
+   "training_rows_before_thinning": 34056
+  }
+ },
+ "repeats": 3,
+ "summary": {
+  "max_cpu_seconds": 0.40282915399999997,
+  "median_cpu_seconds": 0.008895986000000633,
+  "min_cpu_seconds": 0.00049151799999958,
+  "total_cpu_seconds": 0.776996075
+ }
+}

@@ -1,7 +1,7 @@
 # Reproducing the paper
 
 Every number, table and figure of the paper is produced by a script in this repository from the archived
-run records. Section numbers refer to the manuscript of the second revision.
+run records. Section numbers refer to the manuscript of the third revision.
 
 ## Where each result comes from
 
@@ -16,16 +16,20 @@ run records. Section numbers refer to the manuscript of the second revision.
 | Section 5.8, breadth table (Table 5), Fig. 5C | `analysis/breadth.py`, `experiments/check_native_timesfm.py` | `summaries/breadth.json`, `summaries/native_timesfm25.json`, `tables/table_breadth.tex`, `figures/fig5_robustness_native.pdf` |
 | Section 5.2, extended HELIX budget (rows of Table 2, Table S22, Fig. S7) and HELIX beyond the primary configurations (Table S25) | `analysis/second_revision/helix_budget.py`, `figure_s7.py` | `summaries/second_revision/helix_budget.json`, `tables/table_s_helix_budget.tex`, `tables/table_s_helix_new.tex`, `figures/figS7_helix_curves.pdf` |
 | Section 5.3, gate by population (Table S16); Section 5.5, estimators by dataset (Table S18); Section 5.11, healthy channels (Table S19) | `analysis/second_revision/reanalyses.py` | `summaries/second_revision/reanalyses.json`, `tables/table_s_population.tex`, `tables/table_s_estimators.tex`, `tables/table_s_healthy.tex` |
-| Sections 3.3–3.4 and Proposition 3, calibration baseline and deployed fallback (Tables S17, S23) | `analysis/second_revision/calibration_baseline.py`, `calibration_equivalence.py` | `summaries/second_revision/calibration_baseline.json`, `calibration_equivalence.json`, `tables/table_s_baseline.tex`, `tables/table_s_depcal.tex` |
+| Sections 3.3–3.4, calibration baseline and the alternative calibration against the deployed fallback (Tables S17, S23) | `analysis/second_revision/calibration_baseline.py`, `calibration_equivalence.py` | `summaries/second_revision/calibration_baseline.json`, `calibration_equivalence.json`, `tables/table_s_baseline.tex`, `tables/table_s_depcal.tex` |
 | Section 5.5, reconstruction accuracy of the estimators and rows versus penalty (Tables S18, S24) | `analysis/second_revision/reconstruction.py`, `rows_vs_penalty.py` | `summaries/second_revision/reconstruction.json`, `rows_vs_penalty.json`, `tables/table_s_rowspenalty.tex` |
 | Section 5.9, new data sources (Table 6, Tables S20, S21) | `analysis/second_revision/new_sources.py`, `reconstruction.py` | `summaries/second_revision/new_sources.json`, `tables/table_newsources.tex`, `tables/table_s_newsources.tex`, `tables/table_s_newsources_est.tex` |
 | Section 4.5, agreement of the second-revision runs with their references | `analysis/second_revision/evaluator_checks.py` | `summaries/second_revision/evaluator_checks.json` |
+| Section 3.4, Proposition 3 for the calibration as used (Table S26) | `analysis/third_revision/deployed_guarantee.py` | `summaries/third_revision/deployed_guarantee.json`, `tables/table_s_deployed.tex` |
+| Section 5.3, weight and threshold (Tables S27, S28); Section 4.5, agreement with the archive | `analysis/third_revision/gate_variants.py` | `summaries/third_revision/gate_variants.json`, `tables/table_s_components.tex`, `tables/table_s_components_ds.tex` |
+| Section 5.6, combinations of failed channels (Table S29) | `analysis/third_revision/failure_combinations.py` | `summaries/third_revision/failure_combinations.json`, `tables/table_s_combinations.tex` |
+| Section 3.2, numerical diagnostics of the pairwise covariance (Table S30); Section 3.5, cost of the fit | `analysis/third_revision/covariance_stability.py`, `fit_cost.py` | `summaries/third_revision/covariance_stability.json`, `fit_cost.json`, `tables/table_s_covariance.tex` |
 | Fig. 5A–B | `analysis/figures/figures.py` | `figures/fig5_robustness_native.pdf` |
 | Holm-adjusted tests (Table S13) | `analysis/tables.py` | `tables/table_s_holm.tex` |
 | Agreement of the revision reruns with the original records (supplement) | `analysis/hardware_consistency.py` | `summaries/hardware_consistency.json` |
 | Graphical abstract | `analysis/figures/graphical_abstract.py` (needs data, Chronos-2 and a GPU) | `figures/graphical_abstract.pdf` |
 
-`tests/test_results.py` and `tests/test_second_revision.py` check the headline numbers of the paper against
+`tests/test_results.py`, `tests/test_second_revision.py` and `tests/test_third_revision.py` check the headline numbers of the paper against
 the summaries, and `tests/test_records.py` checks the summaries and the package against the run records
 and the data.
 
@@ -79,6 +83,14 @@ bash experiments/second_revision/run_helix.sh beyond            # 14 HELIX fits,
 
 ([experiments/second_revision/README.md](../experiments/second_revision/README.md) describes each set.)
 
+The third revision is rerun with
+
+```bash
+bash experiments/third_revision/run_third_revision.sh all       # 1,200 runs into logs/third_revision/
+```
+
+([experiments/third_revision/README.md](../experiments/third_revision/README.md); these runs were computed on CPU.)
+
 The original study is rerun with the matrix runner of the original release, for example
 
 ```bash
@@ -86,7 +98,8 @@ The original study is rerun with the matrix runner of the original release, for 
     --config experiments/original/configs/gift_sensor_v4_formal_test.json
 ```
 
-Reruns are written to `logs/revision/<set>`, `logs/second_revision/<set>` and `logs/original/<experiment>`,
+Reruns are written to `logs/revision/<set>`, `logs/second_revision/<set>`, `logs/third_revision/<set>` and
+`logs/original/<experiment>`,
 the same layout as `records/`, so `CONTEXTGUARD_RECORDS=logs make summaries` analyses a fresh rerun instead
 of the archive.
 
