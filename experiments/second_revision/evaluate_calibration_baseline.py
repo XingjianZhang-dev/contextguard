@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Revision evaluator with one additional method, ``contextguard_depcal``: ContextGuard with the gate
-calibrated against the deployed complete-outage fallback (zero after standardization; Proposition 3),
+calibrated against the deployed complete-outage fallback (zero after standardization; the alternative calibration of Section 3.4),
 
     calibrate(calibration_rows, conditional_predictor(mu, Sigma), zeros)
 
