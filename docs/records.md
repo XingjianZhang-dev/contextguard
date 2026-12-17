@@ -1,7 +1,7 @@
 # Run records
 
 The run records are archived on Zenodo ([10.5281/zenodo.22124598](https://doi.org/10.5281/zenodo.22124598))
-in four files, which `make records` downloads, verifies and unpacks into `records/`:
+in six files, which `make records` downloads, verifies and unpacks into `records/`:
 
 | File | Contents |
 |---|---|
@@ -9,6 +9,8 @@ in four files, which `make records` downloads, verifies and unpacks into `record
 | `contextguard_records_v4.0.0_new_sources.zip` | `second_revision/`: `new_sources`, `new_sources_clean`, `evaluator_check` |
 | `contextguard_records_v4.0.0_calibration_baseline.zip` | `second_revision/calibration_baseline` |
 | `contextguard_records_v4.0.0_helix.zip` | `second_revision/`: `helix_budget`, `helix_beyond_primary` |
+| `contextguard_records_v5.0.0_gate_variants_primary.zip` | `third_revision/gate_variants/primary` |
+| `contextguard_records_v5.0.0_gate_variants_new_sources.zip` | `third_revision/gate_variants/`: `new_sources`, `cache_check` |
 
 ```
 records/
@@ -42,6 +44,11 @@ records/
     evaluator_check/             gpu_vs_cpu/: GPU repeats of runs computed on CPU                         8
                                  tirex_reference/: a TiRex cell of the revision on the new GPU            2
                                  original_evaluator/: ContextGuard with the original evaluator            2
+  third_revision/                1,300 runs of the third revision (Sections 4.5, 5.3)
+    gate_variants/               the two components of the gate on identical cells, Chronos-2 and
+                                 TimesFM 2.5, 5 methods (topology, ungated, weight only, threshold
+                                 only, gate): primary/ 800, new_sources/ 400                          1,200
+                                 cache_check/: 100 primary runs without reuse of forecasts              100
 ```
 
 Every cell of the corrupted sets is one (configuration, forecaster, severity in {1, 3}, fault seed in
@@ -51,7 +58,9 @@ The second-revision runs were written on two machines. Machine-specific folder p
 manifests and training logs (`dataset_path`, `output`, `imputer_path`, file paths in log messages) were
 replaced by paths relative to the repository root, in the layout used by `experiments/second_revision`;
 nothing else in the records was edited. The Chronos-2 and TimesFM 2.5 runs on Appliances and Beijing PM2.5
-were computed on CPU (`peak_cuda_memory_bytes` is 0).
+were computed on CPU (`peak_cuda_memory_bytes` is 0), as were all runs of the third revision. A manifest of
+the third revision also holds the two components of the gate (`gate_components`: `weight` and `threshold`
+per channel).
 
 ## One run
 
@@ -89,6 +98,8 @@ SHA-256).
 | `lw_ungated`, `lw_gated` | Ledoit-Wolf reconstruction without / with the gate |
 | `nan_native` | failed channel passed to the forecaster as missing values |
 | `helix` | trained HELIX imputer (original study; the checkpoint is identified by `imputer_sha256`) |
-| `contextguard_depcal` | ContextGuard with the gate calibrated against the deployed fallback (Proposition 3) |
+| `contextguard_depcal` | ContextGuard with the gate calibrated against the deployed fallback (the alternative calibration of Section 3.4) |
+| `contextguard_weight` | ContextGuard with the continuous weight only (no threshold; Section 5.3) |
+| `contextguard_threshold` | ContextGuard with the threshold only (unit weight; Section 5.3) |
 
 The names follow the original release, so that records of both studies can be joined directly.
