@@ -2,7 +2,7 @@
 """Forecast-level equivalence of the two calibration baselines (Section 3.4, Supplementary Table S23).
 
 Every ContextGuard cell of the study is repeated with the gate calibrated against the deployed fallback
-(Proposition 3; record name ``contextguard_depcal``) and compared with the published gate: geometric
+(the alternative calibration of Section 3.4; record name ``contextguard_depcal``) and compared with the published gate: geometric
 change over the cells of each evaluation set, the change of every configuration, and whether the two
 gates make the same activation decisions.
 

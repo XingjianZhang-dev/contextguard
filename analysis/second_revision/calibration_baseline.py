@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Calibration baseline and deployed fallback (Sections 3.3 and 3.4, Proposition 3, Supplementary Table S17).
+"""Calibration baseline and deployed fallback (Sections 3.3 and 3.4, Supplementary Table S17).
 
 The gate is calibrated against the fit-segment mean ``mu`` (Eq. 4). A channel that is absent over the whole
 context is filled with the training-prefix location, zero in standardized units (Eq. 6), so the deployed
@@ -8,7 +8,7 @@ configuration this script evaluates
 
   * the published calibration: weight ``a`` and improvement ``I`` of the centred prediction against ``mu``;
   * the same rule against the deployed fallback: weight ``a_deployed``, improvement ``I_deployed`` and
-    gate ``g_deployed`` of the uncentred prediction against zero (Proposition 3);
+    gate ``g_deployed`` of the uncentred prediction against zero (the alternative calibration of Section 3.4);
   * the calibration error of the deployed repair ``g * p`` relative to the deployed fallback.
 
 The calibration rows are rebuilt as in ``contextguard.statistics.training_segments`` and the gate is
