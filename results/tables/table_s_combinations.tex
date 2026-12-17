@@ -1,0 +1,32 @@
+\begin{table}[H]
+\centering
+\caption{Fixed gate under combinations of failed channels (Section~5.6). For random sets $S$ of failed channels (20 per size and configuration, all sets when there are fewer; configurations with at least three channels) and every active channel $j\in S$, Eq.~(2) is solved for the channels that remain observed. Fixed: the gate $g_j$ of the method, calibrated with only channel $j$ missing. Set-specific: Eqs.~(3)--(5) recomputed on the calibration rows for the set $S$. Errors are mean squared reconstruction errors on the rows of the official test contexts relative to the deployed fallback (geometric mean over pairs); the ratio of the two is the geometric mean of the pairwise ratios. Closed: pairs in which the set-specific calibration closes the channel. A size that carries two of these names in a configuration is counted once, under 1, 2 or $C-1$ when it is one of them; in a two-channel configuration the only possible failure is the calibrated one.}
+\label{tab:s-combinations}
+\small
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{llrrrrrr}
+\toprule
+Configurations & $|S|$ & Pairs & Beats fallback & Fixed & Set-specific & Fixed/set-specific & Closed \\
+\midrule
+Primary & 1 & 36 & 36 (100.0\%) & 0.010 & 0.010 & 1.000 & 0 \\
+ & 2 & 137 & 134 (97.8\%) & 0.048 & 0.047 & 1.016 & 2 \\
+ & $\lceil C/4\rceil$ & 111 & 111 (100.0\%) & 0.006 & 0.005 & 1.081 & 1 \\
+ & $\lceil C/2\rceil$ & 401 & 364 (90.8\%) & 0.061 & 0.057 & 1.069 & 25 \\
+ & $\lceil 3C/4\rceil$ & 289 & 270 (93.4\%) & 0.088 & 0.076 & 1.152 & 37 \\
+ & $C-1$ & 470 & 263 (56.0\%) & 0.601 & 0.556 & 1.080 & 222 \\
+\midrule
+Held-out & 1 & 36 & 36 (100.0\%) & 0.010 & 0.010 & 1.000 & 0 \\
+ & 2 & 137 & 132 (96.4\%) & 0.055 & 0.054 & 1.017 & 4 \\
+ & $\lceil C/4\rceil$ & 111 & 103 (92.8\%) & 0.006 & 0.005 & 1.096 & 2 \\
+ & $\lceil C/2\rceil$ & 401 & 353 (88.0\%) & 0.065 & 0.061 & 1.066 & 28 \\
+ & $\lceil 3C/4\rceil$ & 289 & 248 (85.8\%) & 0.079 & 0.071 & 1.119 & 22 \\
+ & $C-1$ & 470 & 282 (60.0\%) & 0.551 & 0.539 & 1.022 & 228 \\
+\midrule
+New networks & 1 & 54 & 54 (100.0\%) & 0.079 & 0.079 & 1.000 & 0 \\
+ & 2 & 158 & 158 (100.0\%) & 0.081 & 0.081 & 1.000 & 0 \\
+ & $\lceil C/4\rceil$ & 308 & 305 (99.0\%) & 0.094 & 0.094 & 1.000 & 1 \\
+ & $\lceil C/2\rceil$ & 605 & 588 (97.2\%) & 0.116 & 0.115 & 1.005 & 13 \\
+ & $\lceil 3C/4\rceil$ & 911 & 873 (95.8\%) & 0.168 & 0.167 & 1.005 & 23 \\
+ & $C-1$ & 859 & 619 (72.1\%) & 0.463 & 0.436 & 1.062 & 270 \\
+\bottomrule
+\end{tabular}}
+\end{table}
