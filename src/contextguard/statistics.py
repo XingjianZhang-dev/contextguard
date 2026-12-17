@@ -5,11 +5,16 @@ standardized per series, thinned to at most ``max_rows`` rows, and split chronol
 fit segment (first 80%) and a calibration segment (last 20%). The fit segment supplies the pooled
 mean and the pairwise covariance (Eq. 1); the calibration segment supplies the clipped weight
 ``a_j``, the improvement ``I_j`` over the pooled-mean fallback, and the gate ``g_j`` (Eqs. 3-5).
+
+Two diagnostics are reported with the fit and do not enter the method: the reduction ``D_j`` of the deployed
+fallback's calibration error by the deployed repair (Proposition 3), and the smallest eigenvalue of the stored
+matrix, which is not positive semidefinite by construction because it is estimated pair by pair.
 """
 
 from __future__ import annotations
 
 import math
+import warnings
 from dataclasses import dataclass
 from typing import Sequence
 
@@ -33,6 +38,11 @@ class TrainingStatistics:
         improvement: ``(C,)`` calibrated improvement ``I_j`` (NaN when the count rule abstains).
         gate: ``(C,)`` gate ``g_j = a_j`` if ``I_j >= tau`` else 0.
         count: ``(C,)`` number of complete calibration rows available for channel ``j``.
+        deployed_improvement: ``(C,)`` diagnostic ``D_j``: share of the deployed fallback's squared error on the
+            calibration rows that the deployed repair ``g_j p_j`` removes (0 for a closed channel, NaN when the
+            count rule abstains). Proposition 3 relates it to ``I_j``.
+        min_eigenvalue: diagnostic, smallest eigenvalue of ``covariance``. Every system solved by the repair is
+            positive definite when it exceeds ``-RIDGE``.
     """
 
     means: list[np.ndarray]
@@ -43,6 +53,8 @@ class TrainingStatistics:
     improvement: np.ndarray
     gate: np.ndarray
     count: np.ndarray
+    deployed_improvement: np.ndarray | None = None
+    min_eigenvalue: float | None = None
 
     @property
     def channels(self) -> int:
@@ -173,6 +185,31 @@ def calibrate(cal_rows: Sequence[np.ndarray], predict, mean: np.ndarray, tau: fl
     return out
 
 
+def deployed_improvement(cal_rows: Sequence[np.ndarray], predict, gate: np.ndarray) -> np.ndarray:
+    """Diagnostic ``D_j`` of Proposition 3 for a fitted gate.
+
+    A channel that is absent over a whole context is deployed as ``g_j p_j`` against the fallback zero (the
+    training-prefix mean in standardized units). ``D_j`` is the share of the fallback's squared error on the
+    complete calibration rows that this repair removes. It does not enter the gate.
+    """
+    channels = gate.shape[0]
+    out = np.full(channels, np.nan)
+    rows = [r for r in cal_rows if r.shape[0]]
+    if not rows:
+        return out
+    cal = np.concatenate(rows, 0)
+    for j in range(channels):
+        others = np.arange(channels) != j
+        valid = np.isfinite(cal[:, j]) & np.isfinite(cal[:, others]).all(1)
+        if valid.sum() < max(32, 4 * channels):
+            continue
+        x = cal[valid, j]
+        total = float(x @ x)
+        repaired = float(gate[j]) * predict(j, cal[valid][:, others], others)
+        out[j] = (total - float(np.square(x - repaired).sum())) / max(total, 1e-12)
+    return out
+
+
 def fit_statistics(
     train: np.ndarray | Sequence[np.ndarray], tau: float = TAU, max_rows: int = 10_000, fit_fraction: float = 0.8
 ) -> TrainingStatistics:
@@ -189,7 +226,17 @@ def fit_statistics(
         train = [train]
     means, scales, fit_rows, cal_rows = _segments(train, max_rows, fit_fraction)
     mean, cov = pooled_moments(fit_rows)
-    gate = calibrate(cal_rows, conditional_predictor(mean, cov), mean, tau)
+    predict = conditional_predictor(mean, cov)
+    gate = calibrate(cal_rows, predict, mean, tau)
+    smallest = float(np.linalg.eigvalsh(cov).min())
+    if smallest <= -RIDGE:
+        warnings.warn(
+            f"the pairwise covariance has an eigenvalue of {smallest:.3g}, below -{RIDGE:g}: the regularized "
+            "systems of the repair are not guaranteed to be positive definite; estimate the covariance from "
+            "complete rows or project it onto the positive semidefinite cone",
+            RuntimeWarning,
+            stacklevel=2,
+        )
     return TrainingStatistics(
         means=means,
         scales=scales,
@@ -199,6 +246,8 @@ def fit_statistics(
         improvement=gate["I"],
         gate=gate["g"].astype(np.float32),
         count=gate["n"],
+        deployed_improvement=deployed_improvement(cal_rows, predict, gate["g"]),
+        min_eigenvalue=smallest,
     )
 
 

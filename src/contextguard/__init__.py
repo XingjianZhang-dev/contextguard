@@ -5,4 +5,4 @@ from .repair import repair
 from .statistics import TAU, TrainingStatistics, fit_statistics
 
 __all__ = ["ContextGuard", "TrainingStatistics", "fit_statistics", "repair", "TAU"]
-__version__ = "3.0.0"
+__version__ = "5.0.0"
