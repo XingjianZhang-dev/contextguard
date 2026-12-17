@@ -82,7 +82,7 @@ ax.text(89.5, 39.0, "zero weight is always feasible", fontsize=6.6, color=INK2)
 box(124, 39, 11.5, 16, fc="#f3f2ef", ec=GR)
 ax.text(129.75, 51.5, "Stored", fontsize=7, ha="center", fontweight="bold", color=INK)
 ax.text(129.75, 47.0, r"$\mu,\ \Sigma,\ g$", fontsize=7.2, ha="center", color=INK)
-ax.text(129.75, 42.3, "0 trainable\nparameters", fontsize=6.2, ha="center", va="center", color=INK2, linespacing=1.05)
+ax.text(129.75, 42.3, "closed-form\nestimates", fontsize=6.2, ha="center", va="center", color=INK2, linespacing=1.05)
 arrow((121.3, 47), (123.4, 47))
 ax.add_patch(
     FancyArrowPatch(

@@ -94,7 +94,7 @@ for k, s_ in enumerate(steps):
     ax.add_patch(plt.Circle((36.6, yy), 1.35, color=CG))
     ax.text(36.6, yy, str(k + 1), color="white", fontsize=7.5, ha="center", va="center", fontweight="bold")
     ax.text(38.8, yy, s_, fontsize=7, color=INK, va="center", linespacing=1.15)
-ax.text(46.5, 5.6, "0 trainable parameters  ·  +1% runtime", fontsize=7, color=INK2, ha="center")
+ax.text(46.5, 5.6, "Closed-form fit  ·  +1% runtime", fontsize=7, color=INK2, ha="center")
 arrow(60.6, 63.6, 18)
 # panel 3: frozen forecaster
 box(64.5, 12.5, 11.5, 11, "#f3f2ef", "#8a8984")
